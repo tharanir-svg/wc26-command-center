@@ -131,36 +131,25 @@
   ],
   "risks": [
     {
-      "title": "Bono Bowl Review: U2 Delivers Halftime Goods & Hits On Netflix & NFL\u2019s First Thanksgiving Eve Game, With A Little Help From Dolly Parton",
+      "title": "No active World Cup security issues detected",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "No matter how many hits and tricks U2 pulled out of the hat at L.A.\u2019s SoFi Stadium, today\u2019s Bono Bowl on Netflix was always going to live in the shadow of the streamer\u2019s square dancing filled Beyonc\u00e9 Bowl from Christmas Day 2024. Accepting the inevitable, the\u2026",
-      "timestamp": "2026-11-29T00:06:14.954857Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://deadline.com/2026/11/u2-halftime-show-performance-review-thanksgiving-eve-1237233462/"
-        }
-      ]
+      "description": "No verified FIFA World Cup 2026 operational, transportation or security disruptions detected.",
+      "timestamp": "2026-11-29T08:00:58.514110Z",
+      "links": []
     }
   ],
   "timeline": [
     {
       "date": "Nov 29",
-      "loc": "Los Angeles",
-      "event": "Bono Bowl Review: U2 Delivers Halftime Goods & Hits On Netflix & NFL\u2019s First Thanksgiving Eve Game, With A Little Help From Dolly Parton",
-      "type": "News",
+      "loc": "Global",
+      "event": "Monitoring cycle completed",
+      "type": "System",
       "confidence": "Confirmed",
       "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://deadline.com/2026/11/u2-halftime-show-performance-review-thanksgiving-eve-1237233462/"
-        }
-      ]
+      "impact": "P3 ADVISORY"
     }
   ],
-  "lastUpdated": "2026-11-29T00:06:14.955303Z"
+  "lastUpdated": "2026-11-29T08:00:58.514287Z"
 }
