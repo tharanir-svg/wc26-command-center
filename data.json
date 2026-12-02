@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 1
+    "p3": 3
   },
   "watchlist": [
     {
@@ -131,25 +131,53 @@
   ],
   "risks": [
     {
-      "title": "2026 FIFA World Cup Officially Licensed Cleat Keychain for $3 + free shipping w/ Prime",
+      "title": "See how World Cup stadium was transformed into a new venue",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "At Amazon, this 2026 FIFA World Cup keychain matches its all-time low of $3. Its 90-day average on is $10. The officially licensed cleat-shaped keychain is made of zinc and attaches with a split ring. Shipping is free for Prime members. Buy Now at Amazon",
-      "timestamp": "2026-12-01T07:21:30.524612Z",
+      "description": "Doha\u2019s Al Janoub Stadium is set to make sporting history",
+      "timestamp": "2026-12-02T05:03:43.001309Z",
       "links": [
         {
           "label": "Source",
-          "url": "https://www.dealnews.com/2026-FIFA-World-Cup-Officially-Licensed-Cleat-Keychain-for-3-free-shipping-w-Prime/22443031.html"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue"
+        }
+      ]
+    },
+    {
+      "title": "LAX\u2019s delayed \u2018people mover\u2019 train could miss huge deadline in latest LA transit embarrassment",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "LAX Automated People Mover will not be ready to operate before Super Bowl LXI on Feb. 14, 2027, at SoFi Stadium in Inglewood.",
+      "timestamp": "2026-12-02T05:03:43.001473Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://nypost.com/2026/11/30/us-news/delayed-lax-people-mover-unlikely-to-be-operational-by-2028-olympics/"
+        }
+      ]
+    },
+    {
+      "title": "Mikel Oyarzabal opens up on guiding Lamine Yamal \u2013 \u201cI see more problems off the pitch than on it\u201d",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Mikel Oyarzabal was a key figure for Spain at the 2026 FIFA World Cup, as he led the line alongside Lamine Yamal. The pair looked fantastic on the pitch, even though it wasn\u2019t the most productive to...",
+      "timestamp": "2026-12-02T05:03:43.001644Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://barcauniversal.com/mikel-oyarzabal-opens-up-on-guiding-lamine-yamal-i-see-more-problems-off-the-pitch-than-on-it/"
         }
       ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 01",
+      "date": "Dec 02",
       "loc": "Global",
-      "event": "2026 FIFA World Cup Officially Licensed Cleat Keychain for $3 + free shipping w/ Prime",
+      "event": "See how World Cup stadium was transformed into a new venue",
       "type": "News",
       "confidence": "Confirmed",
       "risk": "low",
@@ -157,10 +185,40 @@
       "links": [
         {
           "label": "Source",
-          "url": "https://www.dealnews.com/2026-FIFA-World-Cup-Officially-Licensed-Cleat-Keychain-for-3-free-shipping-w-Prime/22443031.html"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue"
+        }
+      ]
+    },
+    {
+      "date": "Dec 02",
+      "loc": "Los Angeles",
+      "event": "LAX\u2019s delayed \u2018people mover\u2019 train could miss huge deadline in latest LA transit embarrassment",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://nypost.com/2026/11/30/us-news/delayed-lax-people-mover-unlikely-to-be-operational-by-2028-olympics/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 02",
+      "loc": "Global",
+      "event": "Mikel Oyarzabal opens up on guiding Lamine Yamal \u2013 \u201cI see more problems off the pitch than on it\u201d",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://barcauniversal.com/mikel-oyarzabal-opens-up-on-guiding-lamine-yamal-i-see-more-problems-off-the-pitch-than-on-it/"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-01T07:21:30.525412Z"
+  "lastUpdated": "2026-12-02T05:03:43.003210Z"
 }
