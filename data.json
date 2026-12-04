@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 5
+    "p3": 1
   },
   "watchlist": [
     {
@@ -136,74 +136,18 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "FIFA\u2019s sponsorship rules require non-sponsors to disappear from World Cup stadiums \u2014 even when the stadium itself carries a non-sponsor\u2019s name. As a result, Levi\u2019s Stadium temporarily became \u201cSan Francisco Bay Area Stadium\u201d, with its Levi\u2019s branding covered. \u2026",
-      "timestamp": "2026-12-03T05:41:59.621145Z",
+      "timestamp": "2026-12-04T06:25:02.949460Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
         }
       ]
-    },
-    {
-      "title": "Wikipedia Reveals the 25 Top Articles Everyone Was Searching for in 2026",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "From 2026 deaths to the FIFA World Cup, Project Hail Mary and Lizzie Borden, Wikipedia users couldn\u2019t stop clicking.",
-      "timestamp": "2026-12-03T05:41:59.621345Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.cnet.com/tech/wikipedia-most-read-top-articles-2026/"
-        }
-      ]
-    },
-    {
-      "title": "See how World Cup stadium was transformed into a new venue",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Doha\u2019s Al Janoub Stadium is set to make sporting history",
-      "timestamp": "2026-12-03T05:41:59.621601Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue"
-        }
-      ]
-    },
-    {
-      "title": "LAX\u2019s delayed \u2018people mover\u2019 train could miss huge deadline in latest LA transit embarrassment",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "LAX Automated People Mover will not be ready to operate before Super Bowl LXI on Feb. 14, 2027, at SoFi Stadium in Inglewood.",
-      "timestamp": "2026-12-03T05:41:59.621697Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://nypost.com/2026/11/30/us-news/delayed-lax-people-mover-unlikely-to-be-operational-by-2028-olympics/"
-        }
-      ]
-    },
-    {
-      "title": "Mikel Oyarzabal opens up on guiding Lamine Yamal \u2013 \u201cI see more problems off the pitch than on it\u201d",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Mikel Oyarzabal was a key figure for Spain at the 2026 FIFA World Cup, as he led the line alongside Lamine Yamal. The pair looked fantastic on the pitch, even though it wasn\u2019t the most productive to...",
-      "timestamp": "2026-12-03T05:41:59.621860Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://barcauniversal.com/mikel-oyarzabal-opens-up-on-guiding-lamine-yamal-i-see-more-problems-off-the-pitch-than-on-it/"
-        }
-      ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 03",
+      "date": "Dec 04",
       "loc": "San Francisco Bay Area",
       "event": "Levi\u2019s \u2013 The Cover-Up: Hiding the Logo Made the Brand Unmissable",
       "type": "News",
@@ -216,67 +160,7 @@
           "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
         }
       ]
-    },
-    {
-      "date": "Dec 03",
-      "loc": "Global",
-      "event": "Wikipedia Reveals the 25 Top Articles Everyone Was Searching for in 2026",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.cnet.com/tech/wikipedia-most-read-top-articles-2026/"
-        }
-      ]
-    },
-    {
-      "date": "Dec 03",
-      "loc": "Global",
-      "event": "See how World Cup stadium was transformed into a new venue",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue"
-        }
-      ]
-    },
-    {
-      "date": "Dec 03",
-      "loc": "Los Angeles",
-      "event": "LAX\u2019s delayed \u2018people mover\u2019 train could miss huge deadline in latest LA transit embarrassment",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://nypost.com/2026/11/30/us-news/delayed-lax-people-mover-unlikely-to-be-operational-by-2028-olympics/"
-        }
-      ]
-    },
-    {
-      "date": "Dec 03",
-      "loc": "Global",
-      "event": "Mikel Oyarzabal opens up on guiding Lamine Yamal \u2013 \u201cI see more problems off the pitch than on it\u201d",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://barcauniversal.com/mikel-oyarzabal-opens-up-on-guiding-lamine-yamal-i-see-more-problems-off-the-pitch-than-on-it/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-03T05:41:59.622102Z"
+  "lastUpdated": "2026-12-04T06:25:02.949822Z"
 }
