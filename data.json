@@ -131,36 +131,25 @@
   ],
   "risks": [
     {
-      "title": "Levi\u2019s \u2013 The Cover-Up: Hiding the Logo Made the Brand Unmissable",
+      "title": "No active World Cup security issues detected",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "FIFA\u2019s sponsorship rules require non-sponsors to disappear from World Cup stadiums \u2014 even when the stadium itself carries a non-sponsor\u2019s name. As a result, Levi\u2019s Stadium temporarily became \u201cSan Francisco Bay Area Stadium\u201d, with its Levi\u2019s branding covered. \u2026",
-      "timestamp": "2026-12-04T06:25:02.949460Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
-        }
-      ]
+      "description": "No verified FIFA World Cup 2026 operational, transportation or security disruptions detected.",
+      "timestamp": "2026-12-04T15:26:17.819162Z",
+      "links": []
     }
   ],
   "timeline": [
     {
       "date": "Dec 04",
-      "loc": "San Francisco Bay Area",
-      "event": "Levi\u2019s \u2013 The Cover-Up: Hiding the Logo Made the Brand Unmissable",
-      "type": "News",
+      "loc": "Global",
+      "event": "Monitoring cycle completed",
+      "type": "System",
       "confidence": "Confirmed",
       "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.llllitl.fr/2026/12/levis-the-cover-up/"
-        }
-      ]
+      "impact": "P3 ADVISORY"
     }
   ],
-  "lastUpdated": "2026-12-04T06:25:02.949822Z"
+  "lastUpdated": "2026-12-04T15:26:17.819336Z"
 }
