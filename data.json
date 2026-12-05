@@ -136,13 +136,13 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No verified FIFA World Cup 2026 operational, transportation or security disruptions detected.",
-      "timestamp": "2026-12-04T22:48:55.282105Z",
+      "timestamp": "2026-12-05T03:54:34.809645Z",
       "links": []
     }
   ],
   "timeline": [
     {
-      "date": "Dec 04",
+      "date": "Dec 05",
       "loc": "Global",
       "event": "Monitoring cycle completed",
       "type": "System",
@@ -151,5 +151,5 @@
       "impact": "P3 ADVISORY"
     }
   ],
-  "lastUpdated": "2026-12-04T22:48:55.282260Z"
+  "lastUpdated": "2026-12-05T03:54:34.809793Z"
 }
