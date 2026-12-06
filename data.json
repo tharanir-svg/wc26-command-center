@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 1
+    "p3": 2
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, L) $8.64 + Free Shipping w/ Prime or on $35+",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Amazon [amazon.com] has *adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, Large)* on sale for *$8.64*. Shipping is free w/ Prime or on orders $35+.",
+      "timestamp": "2026-12-06T09:57:02.840683Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://slickdeals.net/f/20479221-adidas-men-s-chile-fifa-world-cup-2026-t-shirt-pure-ruby-l-8-64-free-shipping-w-prime-or-on-35"
+        }
+      ]
+    },
+    {
       "title": "SEC Championship: Atlanta businesses ready for fans to crowd downtown for final game",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No. 1 Georgia and No. 3 Texas will meet at Mercedes-Benz Stadium on Saturday afternoon. It will be the 35th and final SEC Championship Game, which has been played in Atlanta every year since 1994.",
-      "timestamp": "2026-12-06T02:00:05.290206Z",
+      "timestamp": "2026-12-06T09:57:02.841119Z",
       "links": [
         {
           "label": "Source",
@@ -146,6 +160,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 06",
+      "loc": "Global",
+      "event": "adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, L) $8.64 + Free Shipping w/ Prime or on $35+",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://slickdeals.net/f/20479221-adidas-men-s-chile-fifa-world-cup-2026-t-shirt-pure-ruby-l-8-64-free-shipping-w-prime-or-on-35"
+        }
+      ]
+    },
     {
       "date": "Dec 06",
       "loc": "Atlanta",
@@ -162,5 +191,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-06T02:00:05.291301Z"
+  "lastUpdated": "2026-12-06T09:57:02.841956Z"
 }
