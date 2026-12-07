@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 2
+    "p3": 4
   },
   "watchlist": [
     {
@@ -131,12 +131,40 @@
   ],
   "risks": [
     {
+      "title": "Euro 2028 qualifying draw to shape Spain's path to major titles hat trick in Lamine Yamal era",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "BELFAST, Northern Ireland (AP) \u2014 World and European champion Spain\u2019s path toward another hat trick of major men's soccer titles takes shape Sunday with the qualifying groups draw for the 2028 European Championship.The Euro 2024 and 2026 World Cup winner aims \u2026",
+      "timestamp": "2026-12-07T09:07:24.186583Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sports.yahoo.com/soccer/articles/euro-2028-qualifying-draw-shape-084336890.html"
+        }
+      ]
+    },
+    {
+      "title": "Amazon - Outerstuff Adult FIFA World Cup 2026 Flatbrim Snapback Cap $4.70",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "No special codes or coupons are required. Get this snapback cap while supplies last.",
+      "timestamp": "2026-12-07T09:07:24.186762Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealcatcher.com/deals/clothing-accessories/mens/outerstuff-adult-fifa-world-cup-flatbrim-snapback-cap-494984"
+        }
+      ]
+    },
+    {
       "title": "adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, L) $8.64 + Free Shipping w/ Prime or on $35+",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Amazon [amazon.com] has *adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, Large)* on sale for *$8.64*. Shipping is free w/ Prime or on orders $35+.",
-      "timestamp": "2026-12-07T00:43:50.677490Z",
+      "timestamp": "2026-12-07T09:07:24.187408Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No. 1 Georgia and No. 3 Texas will meet at Mercedes-Benz Stadium on Saturday afternoon. It will be the 35th and final SEC Championship Game, which has been played in Atlanta every year since 1994.",
-      "timestamp": "2026-12-07T00:43:50.677963Z",
+      "timestamp": "2026-12-07T09:07:24.187891Z",
       "links": [
         {
           "label": "Source",
@@ -160,6 +188,36 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 07",
+      "loc": "Global",
+      "event": "Euro 2028 qualifying draw to shape Spain's path to major titles hat trick in Lamine Yamal era",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sports.yahoo.com/soccer/articles/euro-2028-qualifying-draw-shape-084336890.html"
+        }
+      ]
+    },
+    {
+      "date": "Dec 07",
+      "loc": "Global",
+      "event": "Amazon - Outerstuff Adult FIFA World Cup 2026 Flatbrim Snapback Cap $4.70",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealcatcher.com/deals/clothing-accessories/mens/outerstuff-adult-fifa-world-cup-flatbrim-snapback-cap-494984"
+        }
+      ]
+    },
     {
       "date": "Dec 07",
       "loc": "Global",
@@ -191,5 +249,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-07T00:43:50.678377Z"
+  "lastUpdated": "2026-12-07T09:07:24.188163Z"
 }
