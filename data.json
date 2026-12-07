@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 4
+    "p3": 3
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "BELFAST, Northern Ireland (AP) \u2014 World and European champion Spain\u2019s path toward another hat trick of major men's soccer titles takes shape Sunday with the qualifying groups draw for the 2028 European Championship.The Euro 2024 and 2026 World Cup winner aims \u2026",
-      "timestamp": "2026-12-07T09:07:24.186583Z",
+      "timestamp": "2026-12-07T23:24:50.952535Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No special codes or coupons are required. Get this snapback cap while supplies last.",
-      "timestamp": "2026-12-07T09:07:24.186762Z",
+      "timestamp": "2026-12-07T23:24:50.952695Z",
       "links": [
         {
           "label": "Source",
@@ -164,25 +164,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Amazon [amazon.com] has *adidas Men's Chile FIFA World Cup 2026 T-Shirt (Pure Ruby, Large)* on sale for *$8.64*. Shipping is free w/ Prime or on orders $35+.",
-      "timestamp": "2026-12-07T09:07:24.187408Z",
+      "timestamp": "2026-12-07T23:24:50.953230Z",
       "links": [
         {
           "label": "Source",
           "url": "https://slickdeals.net/f/20479221-adidas-men-s-chile-fifa-world-cup-2026-t-shirt-pure-ruby-l-8-64-free-shipping-w-prime-or-on-35"
-        }
-      ]
-    },
-    {
-      "title": "SEC Championship: Atlanta businesses ready for fans to crowd downtown for final game",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "No. 1 Georgia and No. 3 Texas will meet at Mercedes-Benz Stadium on Saturday afternoon. It will be the 35th and final SEC Championship Game, which has been played in Atlanta every year since 1994.",
-      "timestamp": "2026-12-07T09:07:24.187891Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/college-football/articles/sec-championship-atlanta-businesses-ready-095613574.html"
         }
       ]
     }
@@ -232,22 +218,7 @@
           "url": "https://slickdeals.net/f/20479221-adidas-men-s-chile-fifa-world-cup-2026-t-shirt-pure-ruby-l-8-64-free-shipping-w-prime-or-on-35"
         }
       ]
-    },
-    {
-      "date": "Dec 07",
-      "loc": "Atlanta",
-      "event": "SEC Championship: Atlanta businesses ready for fans to crowd downtown for final game",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/college-football/articles/sec-championship-atlanta-businesses-ready-095613574.html"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-07T09:07:24.188163Z"
+  "lastUpdated": "2026-12-07T23:24:50.953530Z"
 }
