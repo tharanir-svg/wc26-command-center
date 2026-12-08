@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 3
+    "p3": 1
   },
   "watchlist": [
     {
@@ -136,39 +136,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "FIFA honors Bras\u00edlia, a Women's World Cup host city, ahead of the Copa do Brasil final Credit: Rafael Ribeiro/CBFFIFA honored Bras\u00edlia, one of the eight host cities for the 2027 Women's World Cup, t...",
-      "timestamp": "2026-12-08T08:44:04.234855Z",
+      "timestamp": "2026-12-08T20:57:48.746790Z",
       "links": [
         {
           "label": "Source",
           "url": "https://onefootball.com/en/news/fifa-honours-brasilia-womens-world-cup-host-before-copa-do-brasil-final-43911822"
-        }
-      ]
-    },
-    {
-      "title": "Euro 2028 qualifying draw to shape Spain's path to major titles hat trick in Lamine Yamal era",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "BELFAST, Northern Ireland (AP) \u2014 World and European champion Spain\u2019s path toward another hat trick of major men's soccer titles takes shape Sunday with the qualifying groups draw for the 2028 European Championship.The Euro 2024 and 2026 World Cup winner aims \u2026",
-      "timestamp": "2026-12-08T08:44:04.235364Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/soccer/articles/euro-2028-qualifying-draw-shape-084336890.html"
-        }
-      ]
-    },
-    {
-      "title": "Amazon - Outerstuff Adult FIFA World Cup 2026 Flatbrim Snapback Cap $4.70",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "No special codes or coupons are required. Get this snapback cap while supplies last.",
-      "timestamp": "2026-12-08T08:44:04.235532Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealcatcher.com/deals/clothing-accessories/mens/outerstuff-adult-fifa-world-cup-flatbrim-snapback-cap-494984"
         }
       ]
     }
@@ -188,37 +160,7 @@
           "url": "https://onefootball.com/en/news/fifa-honours-brasilia-womens-world-cup-host-before-copa-do-brasil-final-43911822"
         }
       ]
-    },
-    {
-      "date": "Dec 08",
-      "loc": "Global",
-      "event": "Euro 2028 qualifying draw to shape Spain's path to major titles hat trick in Lamine Yamal era",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/soccer/articles/euro-2028-qualifying-draw-shape-084336890.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 08",
-      "loc": "Global",
-      "event": "Amazon - Outerstuff Adult FIFA World Cup 2026 Flatbrim Snapback Cap $4.70",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealcatcher.com/deals/clothing-accessories/mens/outerstuff-adult-fifa-world-cup-flatbrim-snapback-cap-494984"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-08T08:44:04.236269Z"
+  "lastUpdated": "2026-12-08T20:57:48.747426Z"
 }
