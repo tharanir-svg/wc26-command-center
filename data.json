@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 2
+    "p3": 1
   },
   "watchlist": [
     {
@@ -136,25 +136,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "\u201cSaturday Night Live U.K.,\u201d \u201cFIFA World Cup\u201d and \u201cHouse of the Dragon\u201d are among the Royal Television Society Craft & Design Award winners. The BBC led with 15 awards across both the scripted and unscripted categories. Series 23 of \u201cStrictly Come Dancing\u201d rec\u2026",
-      "timestamp": "2026-12-09T05:15:17.249369Z",
+      "timestamp": "2026-12-09T19:29:51.923865Z",
       "links": [
         {
           "label": "Source",
           "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/"
-        }
-      ]
-    },
-    {
-      "title": "FIFA honours Bras\u00edlia, Women's World Cup host, before Copa do Brasil final",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "FIFA honors Bras\u00edlia, a Women's World Cup host city, ahead of the Copa do Brasil final Credit: Rafael Ribeiro/CBFFIFA honored Bras\u00edlia, one of the eight host cities for the 2027 Women's World Cup, t...",
-      "timestamp": "2026-12-09T05:15:17.250343Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://onefootball.com/en/news/fifa-honours-brasilia-womens-world-cup-host-before-copa-do-brasil-final-43911822"
         }
       ]
     }
@@ -174,22 +160,7 @@
           "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/"
         }
       ]
-    },
-    {
-      "date": "Dec 09",
-      "loc": "Global",
-      "event": "FIFA honours Bras\u00edlia, Women's World Cup host, before Copa do Brasil final",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://onefootball.com/en/news/fifa-honours-brasilia-womens-world-cup-host-before-copa-do-brasil-final-43911822"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-09T05:15:17.250753Z"
+  "lastUpdated": "2026-12-09T19:29:51.924788Z"
 }
