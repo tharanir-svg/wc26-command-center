@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 1
+    "p3": 3
   },
   "watchlist": [
     {
@@ -131,25 +131,53 @@
   ],
   "risks": [
     {
-      "title": "\u2018SNL U.K.\u2019 and \u2018FIFA World Cup\u2019 Among Royal Television Society Craft and Design Award Winners",
+      "title": "Miami in line to host All Blacks-Argentina Rugby Championship test",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "\u201cSaturday Night Live U.K.,\u201d \u201cFIFA World Cup\u201d and \u201cHouse of the Dragon\u201d are among the Royal Television Society Craft & Design Award winners. The BBC led with 15 awards across both the scripted and unscripted categories. Series 23 of \u201cStrictly Come Dancing\u201d rec\u2026",
-      "timestamp": "2026-12-10T08:37:14.869609Z",
+      "description": "Hard Rock Stadium is the most likely Miami venue, with capacity for 65,000 fans.",
+      "timestamp": "2026-12-11T02:04:15.379642Z",
       "links": [
         {
           "label": "Source",
-          "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/"
+          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/miami-in-line-to-host-all-blacks-argentina-rugby-championship-test/CCXUACDGMJAGXJG4ZLM556LOUU/"
+        }
+      ]
+    },
+    {
+      "title": "I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "LES SNOWDON: Last winter, I was on a consultancy with the Mail's sports desk in London, thinking about what I might do next to keep out of mischief. The answer was staring me in the face.",
+      "timestamp": "2026-12-11T02:04:15.379917Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dailymail.com/sport/football/article-16354545/america-world-cup-travel-football-les-snowdon.html"
+        }
+      ]
+    },
+    {
+      "title": "Ketan leads India to 8-4 win over Bangladesh in Youth Hockey \u2018s World Cup opener",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Jhansi\u2019s Ketan Kushwaha captained India U-18 to an 8-4 win over Bangladesh in the FIH Youth Hockey5s World Cup 2026 opener in Cairo.",
+      "timestamp": "2026-12-11T02:04:15.380025Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/city/kanpur/ketan-leads-india-to-8-4-win-over-bangladesh-in-youth-hockey-s-world-cup-opener/articleshow/136601697.cms"
         }
       ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 10",
-      "loc": "San Francisco Bay Area",
-      "event": "\u2018SNL U.K.\u2019 and \u2018FIFA World Cup\u2019 Among Royal Television Society Craft and Design Award Winners",
+      "date": "Dec 11",
+      "loc": "Miami",
+      "event": "Miami in line to host All Blacks-Argentina Rugby Championship test",
       "type": "News",
       "confidence": "Confirmed",
       "risk": "low",
@@ -157,10 +185,40 @@
       "links": [
         {
           "label": "Source",
-          "url": "https://variety.com/2026/artisans/news/royal-television-society-craft-and-design-award-winners-1236968358/"
+          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/miami-in-line-to-host-all-blacks-argentina-rugby-championship-test/CCXUACDGMJAGXJG4ZLM556LOUU/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 11",
+      "loc": "Global",
+      "event": "I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dailymail.com/sport/football/article-16354545/america-world-cup-travel-football-les-snowdon.html"
+        }
+      ]
+    },
+    {
+      "date": "Dec 11",
+      "loc": "Global",
+      "event": "Ketan leads India to 8-4 win over Bangladesh in Youth Hockey \u2018s World Cup opener",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/city/kanpur/ketan-leads-india-to-8-4-win-over-bangladesh-in-youth-hockey-s-world-cup-opener/articleshow/136601697.cms"
         }
       ]
     }
   ],
-  "lastUpdated": "2026-12-10T08:37:14.870290Z"
+  "lastUpdated": "2026-12-11T02:04:15.381715Z"
 }
