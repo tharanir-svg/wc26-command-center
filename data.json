@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 3
+    "p3": 4
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "2027 Gold Cup returns to World Cup venues with new format and Copa America spot at stake",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Concacaf confirmed 17 of the 18 stadiums for the 2027 Gold Cup, including three that were part of the 2026 World Cup and three that will host the tournament for the first time. \nConcacaf has taken the next step toward the 2027 Gold Cup by announcing the venue\u2026",
+      "timestamp": "2026-12-11T18:44:15.909744Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://worldsoccertalk.com/news/2027-gold-cup-returns-to-world-cup-venues-with-new-format-and-copa-america-spot-at-stake/"
+        }
+      ]
+    },
+    {
       "title": "Miami in line to host All Blacks-Argentina Rugby Championship test",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Hard Rock Stadium is the most likely Miami venue, with capacity for 65,000 fans.",
-      "timestamp": "2026-12-11T02:04:15.379642Z",
+      "timestamp": "2026-12-11T18:44:15.910209Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "LES SNOWDON: Last winter, I was on a consultancy with the Mail's sports desk in London, thinking about what I might do next to keep out of mischief. The answer was staring me in the face.",
-      "timestamp": "2026-12-11T02:04:15.379917Z",
+      "timestamp": "2026-12-11T18:44:15.910366Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Jhansi\u2019s Ketan Kushwaha captained India U-18 to an 8-4 win over Bangladesh in the FIH Youth Hockey5s World Cup 2026 opener in Cairo.",
-      "timestamp": "2026-12-11T02:04:15.380025Z",
+      "timestamp": "2026-12-11T18:44:15.910437Z",
       "links": [
         {
           "label": "Source",
@@ -174,6 +188,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 11",
+      "loc": "Global",
+      "event": "2027 Gold Cup returns to World Cup venues with new format and Copa America spot at stake",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://worldsoccertalk.com/news/2027-gold-cup-returns-to-world-cup-venues-with-new-format-and-copa-america-spot-at-stake/"
+        }
+      ]
+    },
     {
       "date": "Dec 11",
       "loc": "Miami",
@@ -220,5 +249,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-11T02:04:15.381715Z"
+  "lastUpdated": "2026-12-11T18:44:15.911303Z"
 }
