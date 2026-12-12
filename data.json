@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 4
+    "p3": 8
   },
   "watchlist": [
     {
@@ -131,12 +131,68 @@
   ],
   "risks": [
     {
+      "title": "How to watch A Team Called Spain: World Champions online from anywhere",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Here's how to watch A Team Called Spain: World Champions from anywhere, as this four-part docuseries takes fans behind the scenes of Spain's historic 2026 World Cup triumph.",
+      "timestamp": "2026-12-12T09:57:47.392190Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.techradar.com/entertainment/how-to-watch-a-team-called-spain-world-champions"
+        }
+      ]
+    },
+    {
+      "title": "CONCACAF announces host cities, venues for 2027 Gold Cup",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "A total of 17 of 18 host cities and venues for the 2027 CONCACAF Gold Cup have been announced. Levi\u2019s Stadium in Santa Clara, California, Reliant Stadium in Houston, Texas and BMO Field in Toronto, Canada headline the venues chosen to host matches at next sum\u2026",
+      "timestamp": "2026-12-12T09:57:47.392269Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sbisoccer.com/2026/12/concacaf-announces-host-cities-venues-for-2027-gold-cup"
+        }
+      ]
+    },
+    {
+      "title": "BMO Field in Toronto among host sites for 2027 CONCACAF Gold Cup matches",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Toronto's BMO Field will serve as one of 17 host venues for the 2027 Gold Cup, CONCACAF announced Thursday.",
+      "timestamp": "2026-12-12T09:57:47.392439Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cbc.ca/sports/soccer/bmo-field-toronto-host-site-concacaf-gold-cup-2027-9.7456235"
+        }
+      ]
+    },
+    {
+      "title": "sportiq-mcp 0.4.1",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "MCP server for FIFA World Cup 2026 football, Formula 1, and IPL cricket intelligence tools.",
+      "timestamp": "2026-12-12T09:57:47.392453Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://pypi.org/project/sportiq-mcp/0.4.1/"
+        }
+      ]
+    },
+    {
       "title": "2027 Gold Cup returns to World Cup venues with new format and Copa America spot at stake",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Concacaf confirmed 17 of the 18 stadiums for the 2027 Gold Cup, including three that were part of the 2026 World Cup and three that will host the tournament for the first time. \nConcacaf has taken the next step toward the 2027 Gold Cup by announcing the venue\u2026",
-      "timestamp": "2026-12-11T18:44:15.909744Z",
+      "timestamp": "2026-12-12T09:57:47.392481Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Hard Rock Stadium is the most likely Miami venue, with capacity for 65,000 fans.",
-      "timestamp": "2026-12-11T18:44:15.910209Z",
+      "timestamp": "2026-12-12T09:57:47.392915Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "LES SNOWDON: Last winter, I was on a consultancy with the Mail's sports desk in London, thinking about what I might do next to keep out of mischief. The answer was staring me in the face.",
-      "timestamp": "2026-12-11T18:44:15.910366Z",
+      "timestamp": "2026-12-12T09:57:47.393073Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +234,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Jhansi\u2019s Ketan Kushwaha captained India U-18 to an 8-4 win over Bangladesh in the FIH Youth Hockey5s World Cup 2026 opener in Cairo.",
-      "timestamp": "2026-12-11T18:44:15.910437Z",
+      "timestamp": "2026-12-12T09:57:47.393139Z",
       "links": [
         {
           "label": "Source",
@@ -189,7 +245,67 @@
   ],
   "timeline": [
     {
-      "date": "Dec 11",
+      "date": "Dec 12",
+      "loc": "Global",
+      "event": "How to watch A Team Called Spain: World Champions online from anywhere",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.techradar.com/entertainment/how-to-watch-a-team-called-spain-world-champions"
+        }
+      ]
+    },
+    {
+      "date": "Dec 12",
+      "loc": "Toronto",
+      "event": "CONCACAF announces host cities, venues for 2027 Gold Cup",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sbisoccer.com/2026/12/concacaf-announces-host-cities-venues-for-2027-gold-cup"
+        }
+      ]
+    },
+    {
+      "date": "Dec 12",
+      "loc": "Toronto",
+      "event": "BMO Field in Toronto among host sites for 2027 CONCACAF Gold Cup matches",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cbc.ca/sports/soccer/bmo-field-toronto-host-site-concacaf-gold-cup-2027-9.7456235"
+        }
+      ]
+    },
+    {
+      "date": "Dec 12",
+      "loc": "Global",
+      "event": "sportiq-mcp 0.4.1",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://pypi.org/project/sportiq-mcp/0.4.1/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 12",
       "loc": "Global",
       "event": "2027 Gold Cup returns to World Cup venues with new format and Copa America spot at stake",
       "type": "News",
@@ -204,7 +320,7 @@
       ]
     },
     {
-      "date": "Dec 11",
+      "date": "Dec 12",
       "loc": "Miami",
       "event": "Miami in line to host All Blacks-Argentina Rugby Championship test",
       "type": "News",
@@ -219,7 +335,7 @@
       ]
     },
     {
-      "date": "Dec 11",
+      "date": "Dec 12",
       "loc": "Global",
       "event": "I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
       "type": "News",
@@ -234,7 +350,7 @@
       ]
     },
     {
-      "date": "Dec 11",
+      "date": "Dec 12",
       "loc": "Global",
       "event": "Ketan leads India to 8-4 win over Bangladesh in Youth Hockey \u2018s World Cup opener",
       "type": "News",
@@ -249,5 +365,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-11T18:44:15.911303Z"
+  "lastUpdated": "2026-12-12T09:57:47.393612Z"
 }
