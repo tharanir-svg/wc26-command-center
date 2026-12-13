@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 8
+    "p3": 12
   },
   "watchlist": [
     {
@@ -131,12 +131,110 @@
   ],
   "risks": [
     {
+      "title": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "After being televised on Fox for the last three editions of the competition, the FIFA World Cup television rights in the United States are changing hands.",
+      "timestamp": "2026-12-13T01:43:30.166123Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.sportingnews.com/us/soccer/news/netflix-world-cup-tv-rights-usa-fifa-deal-streaming-service/d3fb96aa082cfd81df551572"
+        }
+      ]
+    },
+    {
+      "title": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "This year, the 2026 FIFA World Cup became one of the biggest events in the history of the internet. A year later,\u00a0TikTok\u00a0will try to capitalize on the gains it has made within global soccer communities.\nThe video app is the first company to be designated as a\u2026",
+      "timestamp": "2026-12-13T01:43:30.166351Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/"
+        }
+      ]
+    },
+    {
+      "title": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Netflix is closing in on securing rights to the 2030 and 2034 FIFA World Cup soccer tournaments, according to a statement Friday from rival bidder Fox Sports. Neither FIFA nor Netflix could confirm a deal for the rights when contacted by Deadline, with Netfli\u2026",
+      "timestamp": "2026-12-13T01:43:30.166625Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/"
+        }
+      ]
+    },
+    {
+      "title": "Trump administration accused of pressuring FIFA to sack official over Biden links",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Trump administration accused of pressuring FIFA to sack World Cup security official David Ceasar over Biden links, a claim FIFA treats as restructuring.\n\nRead More: https://punchng.com/trump-administration-accused-of-pressuring-fifa-to-sack-official-over-bide\u2026",
+      "timestamp": "2026-12-13T01:43:30.166691Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://punchng.com/trump-administration-accused-of-pressuring-fifa-to-sack-official-over-biden-links/"
+        }
+      ]
+    },
+    {
+      "title": "Netflix Lands FIFA Men\u2019s World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Netflix has nabbed U.S. media rights for the men\u2019s FIFA World Cup soccer tournaments in 2030 and 2034, according to several media reports \u2014 outbidding Fox and marking the streamer\u2019s biggest foray yet into live sports. Netflix is paying between $3.5 billion an\u2026",
+      "timestamp": "2026-12-13T01:43:30.166738Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+        }
+      ]
+    },
+    {
+      "title": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received \u00a3320,000 pay-off",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Donald Trump has been accused of ordering FIFA president Gianni Infantino to sack an official over his links to former United States premier Joe Biden, according to reports.",
+      "timestamp": "2026-12-13T01:43:30.166850Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dailymail.com/sport/football/article-16362771/Donald-Trump-ordered-Gianni-Infantino-sack-FIFA-official-2026-World-Cup-committee.html"
+        }
+      ]
+    },
+    {
+      "title": "2027 World Cup host cities: Where will games be played in Brazil?",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "The 2027 Women's World Cup will take place across eight Brazilian cities. Here's a look at the host cities, stadiums and matches, including the final in Rio de Janeiro.",
+      "timestamp": "2026-12-13T01:43:30.167014Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/11/2027-womens-world-cup-host-cities-stadiums-brazil/93135998007/"
+        }
+      ]
+    },
+    {
       "title": "How to watch A Team Called Spain: World Champions online from anywhere",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Here's how to watch A Team Called Spain: World Champions from anywhere, as this four-part docuseries takes fans behind the scenes of Spain's historic 2026 World Cup triumph.",
-      "timestamp": "2026-12-12T09:57:47.392190Z",
+      "timestamp": "2026-12-13T01:43:30.167396Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +248,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "A total of 17 of 18 host cities and venues for the 2027 CONCACAF Gold Cup have been announced. Levi\u2019s Stadium in Santa Clara, California, Reliant Stadium in Houston, Texas and BMO Field in Toronto, Canada headline the venues chosen to host matches at next sum\u2026",
-      "timestamp": "2026-12-12T09:57:47.392269Z",
+      "timestamp": "2026-12-13T01:43:30.167449Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +262,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Toronto's BMO Field will serve as one of 17 host venues for the 2027 Gold Cup, CONCACAF announced Thursday.",
-      "timestamp": "2026-12-12T09:57:47.392439Z",
+      "timestamp": "2026-12-13T01:43:30.167703Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +276,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "MCP server for FIFA World Cup 2026 football, Formula 1, and IPL cricket intelligence tools.",
-      "timestamp": "2026-12-12T09:57:47.392453Z",
+      "timestamp": "2026-12-13T01:43:30.167736Z",
       "links": [
         {
           "label": "Source",
@@ -192,60 +290,123 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Concacaf confirmed 17 of the 18 stadiums for the 2027 Gold Cup, including three that were part of the 2026 World Cup and three that will host the tournament for the first time. \nConcacaf has taken the next step toward the 2027 Gold Cup by announcing the venue\u2026",
-      "timestamp": "2026-12-12T09:57:47.392481Z",
+      "timestamp": "2026-12-13T01:43:30.167782Z",
       "links": [
         {
           "label": "Source",
           "url": "https://worldsoccertalk.com/news/2027-gold-cup-returns-to-world-cup-venues-with-new-format-and-copa-america-spot-at-stake/"
         }
       ]
-    },
-    {
-      "title": "Miami in line to host All Blacks-Argentina Rugby Championship test",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Hard Rock Stadium is the most likely Miami venue, with capacity for 65,000 fans.",
-      "timestamp": "2026-12-12T09:57:47.392915Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/miami-in-line-to-host-all-blacks-argentina-rugby-championship-test/CCXUACDGMJAGXJG4ZLM556LOUU/"
-        }
-      ]
-    },
-    {
-      "title": "I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "LES SNOWDON: Last winter, I was on a consultancy with the Mail's sports desk in London, thinking about what I might do next to keep out of mischief. The answer was staring me in the face.",
-      "timestamp": "2026-12-12T09:57:47.393073Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dailymail.com/sport/football/article-16354545/america-world-cup-travel-football-les-snowdon.html"
-        }
-      ]
-    },
-    {
-      "title": "Ketan leads India to 8-4 win over Bangladesh in Youth Hockey \u2018s World Cup opener",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Jhansi\u2019s Ketan Kushwaha captained India U-18 to an 8-4 win over Bangladesh in the FIH Youth Hockey5s World Cup 2026 opener in Cairo.",
-      "timestamp": "2026-12-12T09:57:47.393139Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/city/kanpur/ketan-leads-india-to-8-4-win-over-bangladesh-in-youth-hockey-s-world-cup-opener/articleshow/136601697.cms"
-        }
-      ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 12",
+      "date": "Dec 13",
+      "loc": "San Francisco Bay Area",
+      "event": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.sportingnews.com/us/soccer/news/netflix-world-cup-tv-rights-usa-fifa-deal-streaming-service/d3fb96aa082cfd81df551572"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://deadline.com/2026/12/netflix-world-cup-rights-fox-sports-1237248219/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "Trump administration accused of pressuring FIFA to sack official over Biden links",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://punchng.com/trump-administration-accused-of-pressuring-fifa-to-sack-official-over-biden-links/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "Netflix Lands FIFA Men\u2019s World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received \u00a3320,000 pay-off",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dailymail.com/sport/football/article-16362771/Donald-Trump-ordered-Gianni-Infantino-sack-FIFA-official-2026-World-Cup-committee.html"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
+      "loc": "Global",
+      "event": "2027 World Cup host cities: Where will games be played in Brazil?",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/11/2027-womens-world-cup-host-cities-stadiums-brazil/93135998007/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 13",
       "loc": "Global",
       "event": "How to watch A Team Called Spain: World Champions online from anywhere",
       "type": "News",
@@ -260,7 +421,7 @@
       ]
     },
     {
-      "date": "Dec 12",
+      "date": "Dec 13",
       "loc": "Toronto",
       "event": "CONCACAF announces host cities, venues for 2027 Gold Cup",
       "type": "News",
@@ -275,7 +436,7 @@
       ]
     },
     {
-      "date": "Dec 12",
+      "date": "Dec 13",
       "loc": "Toronto",
       "event": "BMO Field in Toronto among host sites for 2027 CONCACAF Gold Cup matches",
       "type": "News",
@@ -290,7 +451,7 @@
       ]
     },
     {
-      "date": "Dec 12",
+      "date": "Dec 13",
       "loc": "Global",
       "event": "sportiq-mcp 0.4.1",
       "type": "News",
@@ -305,7 +466,7 @@
       ]
     },
     {
-      "date": "Dec 12",
+      "date": "Dec 13",
       "loc": "Global",
       "event": "2027 Gold Cup returns to World Cup venues with new format and Copa America spot at stake",
       "type": "News",
@@ -318,52 +479,7 @@
           "url": "https://worldsoccertalk.com/news/2027-gold-cup-returns-to-world-cup-venues-with-new-format-and-copa-america-spot-at-stake/"
         }
       ]
-    },
-    {
-      "date": "Dec 12",
-      "loc": "Miami",
-      "event": "Miami in line to host All Blacks-Argentina Rugby Championship test",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/miami-in-line-to-host-all-blacks-argentina-rugby-championship-test/CCXUACDGMJAGXJG4ZLM556LOUU/"
-        }
-      ]
-    },
-    {
-      "date": "Dec 12",
-      "loc": "Global",
-      "event": "I went to the 2026 World Cup expecting ICE officers on every corner... but this is the real truth behind the most controversial tournament in history",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dailymail.com/sport/football/article-16354545/america-world-cup-travel-football-les-snowdon.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 12",
-      "loc": "Global",
-      "event": "Ketan leads India to 8-4 win over Bangladesh in Youth Hockey \u2018s World Cup opener",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/city/kanpur/ketan-leads-india-to-8-4-win-over-bangladesh-in-youth-hockey-s-world-cup-opener/articleshow/136601697.cms"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-12T09:57:47.393612Z"
+  "lastUpdated": "2026-12-13T01:43:30.167931Z"
 }
