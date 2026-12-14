@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 7
+    "p3": 8
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from $5.71 + Free Shipping w/ Prime or on $35+",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Amazon [amazon.com] has *Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes)* on sale from *$5.71*. Shipping is free w/ Prime or on orders $35+.",
+      "timestamp": "2026-12-14T05:56:33.841589Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
+        }
+      ]
+    },
+    {
       "title": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "After being televised on Fox for the last three editions of the competition, the FIFA World Cup television rights in the United States are changing hands.",
-      "timestamp": "2026-12-13T15:05:48.923539Z",
+      "timestamp": "2026-12-14T05:56:33.842187Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "This year, the 2026 FIFA World Cup became one of the biggest events in the history of the internet. A year later,\u00a0TikTok\u00a0will try to capitalize on the gains it has made within global soccer communities.\nThe video app is the first company to be designated as a\u2026",
-      "timestamp": "2026-12-13T15:05:48.923791Z",
+      "timestamp": "2026-12-14T05:56:33.842347Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix is closing in on securing rights to the 2030 and 2034 FIFA World Cup soccer tournaments, according to a statement Friday from rival bidder Fox Sports. Neither FIFA nor Netflix could confirm a deal for the rights when contacted by Deadline, with Netfli\u2026",
-      "timestamp": "2026-12-13T15:05:48.924089Z",
+      "timestamp": "2026-12-14T05:56:33.842558Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Trump administration accused of pressuring FIFA to sack World Cup security official David Ceasar over Biden links, a claim FIFA treats as restructuring.\n\nRead More: https://punchng.com/trump-administration-accused-of-pressuring-fifa-to-sack-official-over-bide\u2026",
-      "timestamp": "2026-12-13T15:05:48.924157Z",
+      "timestamp": "2026-12-14T05:56:33.842612Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix has nabbed U.S. media rights for the men\u2019s FIFA World Cup soccer tournaments in 2030 and 2034, according to several media reports \u2014 outbidding Fox and marking the streamer\u2019s biggest foray yet into live sports. Netflix is paying between $3.5 billion an\u2026",
-      "timestamp": "2026-12-13T15:05:48.924207Z",
+      "timestamp": "2026-12-14T05:56:33.842672Z",
       "links": [
         {
           "label": "Source",
@@ -206,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Donald Trump has been accused of ordering FIFA president Gianni Infantino to sack an official over his links to former United States premier Joe Biden, according to reports.",
-      "timestamp": "2026-12-13T15:05:48.924327Z",
+      "timestamp": "2026-12-14T05:56:33.842769Z",
       "links": [
         {
           "label": "Source",
@@ -220,7 +234,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The 2027 Women's World Cup will take place across eight Brazilian cities. Here's a look at the host cities, stadiums and matches, including the final in Rio de Janeiro.",
-      "timestamp": "2026-12-13T15:05:48.924509Z",
+      "timestamp": "2026-12-14T05:56:33.842938Z",
       "links": [
         {
           "label": "Source",
@@ -231,7 +245,22 @@
   ],
   "timeline": [
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
+      "loc": "Global",
+      "event": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from $5.71 + Free Shipping w/ Prime or on $35+",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
+        }
+      ]
+    },
+    {
+      "date": "Dec 14",
       "loc": "San Francisco Bay Area",
       "event": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
       "type": "News",
@@ -246,7 +275,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
       "type": "News",
@@ -261,7 +290,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "Netflix Closes In On U.S. World Cup Rights Deal Worth Almost $4B",
       "type": "News",
@@ -276,7 +305,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "Trump administration accused of pressuring FIFA to sack official over Biden links",
       "type": "News",
@@ -291,7 +320,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "Netflix Lands FIFA Men\u2019s World Cup Streaming Rights for 2030 and 2034 in $3.5 Billion-Plus Deal: Report",
       "type": "News",
@@ -306,7 +335,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "Donald Trump 'ordered Gianni Infantino to sack top FIFA official' who was part of 2026 World Cup committee and received \u00a3320,000 pay-off",
       "type": "News",
@@ -321,7 +350,7 @@
       ]
     },
     {
-      "date": "Dec 13",
+      "date": "Dec 14",
       "loc": "Global",
       "event": "2027 World Cup host cities: Where will games be played in Brazil?",
       "type": "News",
@@ -336,5 +365,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-13T15:05:48.925095Z"
+  "lastUpdated": "2026-12-14T05:56:33.843075Z"
 }
