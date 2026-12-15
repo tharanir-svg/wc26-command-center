@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 4
+    "p3": 2
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix has reportedly won the U.S. English- and Spanish-language broadcast rights for the 2030 and 2034 men's FIFA World Cups in a deal valued between $3.75 billion and $4 billion, outbidding Fox Sports and Amazon by $700 million. The move prompted a sharp b\u2026",
-      "timestamp": "2026-12-14T23:53:42.926186Z",
+      "timestamp": "2026-12-15T17:09:04.652422Z",
       "links": [
         {
           "label": "Source",
@@ -150,46 +150,18 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Amazon [amazon.com] has *Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes)* on sale from *$5.71*. Shipping is free w/ Prime or on orders $35+.",
-      "timestamp": "2026-12-14T23:53:42.926443Z",
+      "timestamp": "2026-12-15T17:09:04.652677Z",
       "links": [
         {
           "label": "Source",
           "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
         }
       ]
-    },
-    {
-      "title": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "After being televised on Fox for the last three editions of the competition, the FIFA World Cup television rights in the United States are changing hands.",
-      "timestamp": "2026-12-14T23:53:42.927060Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.sportingnews.com/us/soccer/news/netflix-world-cup-tv-rights-usa-fifa-deal-streaming-service/d3fb96aa082cfd81df551572"
-        }
-      ]
-    },
-    {
-      "title": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "This year, the 2026 FIFA World Cup became one of the biggest events in the history of the internet. A year later,\u00a0TikTok\u00a0will try to capitalize on the gains it has made within global soccer communities.\nThe video app is the first company to be designated as a\u2026",
-      "timestamp": "2026-12-14T23:53:42.927266Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/"
-        }
-      ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 14",
+      "date": "Dec 15",
       "loc": "San Francisco Bay Area",
       "event": "End of era on US television: Netflix reportedly wins $4 billion bid for 2030 and 2034 men's World Cups, leaving Fox Sports fuming",
       "type": "News",
@@ -204,7 +176,7 @@
       ]
     },
     {
-      "date": "Dec 14",
+      "date": "Dec 15",
       "loc": "Global",
       "event": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from $5.71 + Free Shipping w/ Prime or on $35+",
       "type": "News",
@@ -217,37 +189,7 @@
           "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
         }
       ]
-    },
-    {
-      "date": "Dec 14",
-      "loc": "San Francisco Bay Area",
-      "event": "Netflix reportedly wins World Cup TV rights in USA: Explaining $3.5 billion FIFA deal for streaming service in 2030, 2034",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.sportingnews.com/us/soccer/news/netflix-world-cup-tv-rights-usa-fifa-deal-streaming-service/d3fb96aa082cfd81df551572"
-        }
-      ]
-    },
-    {
-      "date": "Dec 14",
-      "loc": "Global",
-      "event": "At the 2027 FIFA Women\u2019s World Cup, TikTok will show off its soccer skills",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.tubefilter.com/2026/12/11/tiktok-preferred-platform-2027-fifa-womens-world-cup/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-14T23:53:42.927566Z"
+  "lastUpdated": "2026-12-15T17:09:04.653445Z"
 }
