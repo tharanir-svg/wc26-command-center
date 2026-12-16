@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 6
+    "p3": 5
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "New York Mayor Zohran Mamdani sends a 'people's game' message as Netflix wins US streaming rights for FIFA 2030 and 2034 World Cups, says: Shouldn't be...",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "New York City Mayor Zohran Mamdani has criticised Netflix's reported deal for the US rights to the FIFA World Cup 2030 and 2034, posting that the people's game shouldn't be behind a paywall. The New York Times reports Netflix will pay more than $3.5 billion f\u2026",
+      "timestamp": "2026-12-16T19:11:03.037526Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
+        }
+      ]
+    },
+    {
       "title": "College Football Playoff National Championship Game to return to Miami's Hard Rock Stadium in 2030",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Hard Rock Stadium will get to host the national championship game for a third time in 2030.",
-      "timestamp": "2026-12-16T08:11:00.992386Z",
+      "timestamp": "2026-12-16T19:11:03.037790Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "New York City/ New Jersey was one of the host cities for the 2026 World Cup, and NYC Mayor Zohran Mamdani made his love for soccer abundantly clear, helping make tickets affordable for everyday New Yorkers and even announcing 24/7 soccer fields open to the pu\u2026",
-      "timestamp": "2026-12-16T08:11:00.992529Z",
+      "timestamp": "2026-12-16T19:11:03.037916Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The College Football Playoff national title game is coming back to South Florida. Hard Rock Stadium will host the 2030 national championship, the CFP announced on Monday. Hard Rock Stadium will become the first three-time host of the CFP National Championship\u2026",
-      "timestamp": "2026-12-16T08:11:00.992568Z",
+      "timestamp": "2026-12-16T19:11:03.037958Z",
       "links": [
         {
           "label": "Source",
@@ -178,44 +192,31 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The future of watching the FIFA World Cup in the United States has become a point of contention, with one of the country\u2019s most prominent soccer fans weighing in on the debate. New York City Mayor Zohran Mamdani criticized the prospect of Americans needing a \u2026",
-      "timestamp": "2026-12-16T08:11:00.992604Z",
+      "timestamp": "2026-12-16T19:11:03.037997Z",
       "links": [
         {
           "label": "Source",
           "url": "https://firstforsports.com/nyc-mayor-mamdani-slams-netflixs-3-5-billion-world-cup-deal-game-shouldnt-be-behind-a-paywall/"
         }
       ]
-    },
-    {
-      "title": "End of era on US television: Netflix reportedly wins $4 billion bid for 2030 and 2034 men's World Cups, leaving Fox Sports fuming",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Netflix has reportedly won the U.S. English- and Spanish-language broadcast rights for the 2030 and 2034 men's FIFA World Cups in a deal valued between $3.75 billion and $4 billion, outbidding Fox Sports and Amazon by $700 million. The move prompted a sharp b\u2026",
-      "timestamp": "2026-12-16T08:11:00.993441Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/end-of-era-on-us-television-netflix-reportedly-wins-4-billion-bid-for-2030-and-2034-mens-world-cups-leaving-fox-sports-fuming/articleshow/136701498.cms"
-        }
-      ]
-    },
-    {
-      "title": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from $5.71 + Free Shipping w/ Prime or on $35+",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Amazon [amazon.com] has *Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes)* on sale from *$5.71*. Shipping is free w/ Prime or on orders $35+.",
-      "timestamp": "2026-12-16T08:11:00.993735Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 16",
+      "loc": "Global",
+      "event": "New York Mayor Zohran Mamdani sends a 'people's game' message as Netflix wins US streaming rights for FIFA 2030 and 2034 World Cups, says: Shouldn't be...",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
+        }
+      ]
+    },
     {
       "date": "Dec 16",
       "loc": "Miami",
@@ -275,37 +276,7 @@
           "url": "https://firstforsports.com/nyc-mayor-mamdani-slams-netflixs-3-5-billion-world-cup-deal-game-shouldnt-be-behind-a-paywall/"
         }
       ]
-    },
-    {
-      "date": "Dec 16",
-      "loc": "San Francisco Bay Area",
-      "event": "End of era on US television: Netflix reportedly wins $4 billion bid for 2030 and 2034 men's World Cups, leaving Fox Sports fuming",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/end-of-era-on-us-television-netflix-reportedly-wins-4-billion-bid-for-2030-and-2034-mens-world-cups-leaving-fox-sports-fuming/articleshow/136701498.cms"
-        }
-      ]
-    },
-    {
-      "date": "Dec 16",
-      "loc": "Global",
-      "event": "Outerstuff Men's FIFA World Cup 2026 Host City T-Shirt (Various Colors/Sizes) from $5.71 + Free Shipping w/ Prime or on $35+",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://slickdeals.net/f/20523462-outerstuff-men-s-fifa-world-cup-2026-host-city-t-shirt-various-colors-sizes-from-5-71-free-shipping-w-prime-or-on-35"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-16T08:11:00.994252Z"
+  "lastUpdated": "2026-12-16T19:11:03.039120Z"
 }
