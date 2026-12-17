@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 5
+    "p3": 4
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
-      "timestamp": "2026-12-17T19:25:37.504720Z",
+      "timestamp": "2026-12-17T23:11:35.846383Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
-      "timestamp": "2026-12-17T19:25:37.504809Z",
+      "timestamp": "2026-12-17T23:11:35.846482Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has revealed the sarcastic reply he gave Lionel Messi after the Argentina captain demanded he be sent off for covering his mouth during the 2026 World Cup final. Speaking in Amazon\u2019s new documentary, the Real Madrid left-back adm\u2026",
-      "timestamp": "2026-12-17T19:25:37.505220Z",
+      "timestamp": "2026-12-17T23:11:35.846939Z",
       "links": [
         {
           "label": "Source",
@@ -178,25 +178,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has finally revealed what he said to Lionel Messi during their viral 2026 World Cup final confrontation. Appearing in the new Amazon Prime Video documentary 'A Team Called Spain, World Champions 2026', the Real Madrid full-back a\u2026",
-      "timestamp": "2026-12-17T19:25:37.505458Z",
+      "timestamp": "2026-12-17T23:11:35.847251Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.goal.com/en-us/news/marc-cucurella-lionel-messi-2026-world-cup-final-conversation/blta106d581ee272fc6"
-        }
-      ]
-    },
-    {
-      "title": "New York Mayor Zohran Mamdani sends a 'people's game' message as Netflix wins US streaming rights for FIFA 2030 and 2034 World Cups, says: Shouldn't be...",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "New York City Mayor Zohran Mamdani has criticised Netflix's reported deal for the US rights to the FIFA World Cup 2030 and 2034, posting that the people's game shouldn't be behind a paywall. The New York Times reports Netflix will pay more than $3.5 billion f\u2026",
-      "timestamp": "2026-12-17T19:25:37.506245Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
         }
       ]
     }
@@ -261,22 +247,7 @@
           "url": "https://www.goal.com/en-us/news/marc-cucurella-lionel-messi-2026-world-cup-final-conversation/blta106d581ee272fc6"
         }
       ]
-    },
-    {
-      "date": "Dec 17",
-      "loc": "Global",
-      "event": "New York Mayor Zohran Mamdani sends a 'people's game' message as Netflix wins US streaming rights for FIFA 2030 and 2034 World Cups, says: Shouldn't be...",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T19:25:37.506445Z"
+  "lastUpdated": "2026-12-17T23:11:35.848236Z"
 }
