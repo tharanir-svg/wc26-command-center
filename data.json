@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 6
+    "p3": 7
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "'Of course I was scared': Marc Cucurella reveals how Lionel Messi tried to get him sent off over covered mouth in 2026 World Cup final",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Spain defender Marc Cucurella has revealed the sarcastic reply he gave Lionel Messi after the Argentina captain demanded he be sent off for covering his mouth during the 2026 World Cup final. Speaking in Amazon\u2019s new documentary, the Real Madrid left-back adm\u2026",
+      "timestamp": "2026-12-17T14:40:59.229580Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/of-course-i-was-scared-marc-cucurella-reveals-how-lionel-messi-tried-to-get-him-sent-off-over-covered-mouth-in-2026-world-cup-final/articleshow/136788772.cms"
+        }
+      ]
+    },
+    {
       "title": "'I'm very bad and you're very good!' - Marc Cucurella finally reveals hilarious words to Lionel Messi after red card scare in 2026 World Cup final",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has finally revealed what he said to Lionel Messi during their viral 2026 World Cup final confrontation. Appearing in the new Amazon Prime Video documentary 'A Team Called Spain, World Champions 2026', the Real Madrid full-back a\u2026",
-      "timestamp": "2026-12-17T07:50:15.900361Z",
+      "timestamp": "2026-12-17T14:40:59.229785Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "New York City Mayor Zohran Mamdani has criticised Netflix's reported deal for the US rights to the FIFA World Cup 2030 and 2034, posting that the people's game shouldn't be behind a paywall. The New York Times reports Netflix will pay more than $3.5 billion f\u2026",
-      "timestamp": "2026-12-17T07:50:15.901039Z",
+      "timestamp": "2026-12-17T14:40:59.230374Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Hard Rock Stadium will get to host the national championship game for a third time in 2030.",
-      "timestamp": "2026-12-17T07:50:15.901213Z",
+      "timestamp": "2026-12-17T14:40:59.230545Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "New York City/ New Jersey was one of the host cities for the 2026 World Cup, and NYC Mayor Zohran Mamdani made his love for soccer abundantly clear, helping make tickets affordable for everyday New Yorkers and even announcing 24/7 soccer fields open to the pu\u2026",
-      "timestamp": "2026-12-17T07:50:15.901298Z",
+      "timestamp": "2026-12-17T14:40:59.230624Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The College Football Playoff national title game is coming back to South Florida. Hard Rock Stadium will host the 2030 national championship, the CFP announced on Monday. Hard Rock Stadium will become the first three-time host of the CFP National Championship\u2026",
-      "timestamp": "2026-12-17T07:50:15.901329Z",
+      "timestamp": "2026-12-17T14:40:59.230652Z",
       "links": [
         {
           "label": "Source",
@@ -206,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The future of watching the FIFA World Cup in the United States has become a point of contention, with one of the country\u2019s most prominent soccer fans weighing in on the debate. New York City Mayor Zohran Mamdani criticized the prospect of Americans needing a \u2026",
-      "timestamp": "2026-12-17T07:50:15.901357Z",
+      "timestamp": "2026-12-17T14:40:59.230681Z",
       "links": [
         {
           "label": "Source",
@@ -216,6 +230,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 17",
+      "loc": "Global",
+      "event": "'Of course I was scared': Marc Cucurella reveals how Lionel Messi tried to get him sent off over covered mouth in 2026 World Cup final",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/of-course-i-was-scared-marc-cucurella-reveals-how-lionel-messi-tried-to-get-him-sent-off-over-covered-mouth-in-2026-world-cup-final/articleshow/136788772.cms"
+        }
+      ]
+    },
     {
       "date": "Dec 17",
       "loc": "Global",
@@ -307,5 +336,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-17T07:50:15.901929Z"
+  "lastUpdated": "2026-12-17T14:40:59.230837Z"
 }
