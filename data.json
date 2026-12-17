@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 7
+    "p3": 5
   },
   "watchlist": [
     {
@@ -131,12 +131,40 @@
   ],
   "risks": [
     {
+      "title": "LEGO Editions FIFA World Cup Official Trophy Building Set for $113 + free shipping",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
+      "timestamp": "2026-12-17T19:25:37.504720Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealnews.com/products/LEGO/LEGO-Editions-FIFA-World-Cup-Official-Trophy-Building-Set/573111.html"
+        }
+      ]
+    },
+    {
+      "title": "Cristiano Ronaldo couldn\u2019t escape 2026 World Cup heartbreak as documentary reveals Spain\u2019s Luis de la Fuente used one key weapon against Portugal",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
+      "timestamp": "2026-12-17T19:25:37.504809Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-couldnt-escape-2026-world-cup-heartbreak-as-documentary-reveals-spains-luis-de-la-fuente-used-one-key-weapon-against-portugal/"
+        }
+      ]
+    },
+    {
       "title": "'Of course I was scared': Marc Cucurella reveals how Lionel Messi tried to get him sent off over covered mouth in 2026 World Cup final",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has revealed the sarcastic reply he gave Lionel Messi after the Argentina captain demanded he be sent off for covering his mouth during the 2026 World Cup final. Speaking in Amazon\u2019s new documentary, the Real Madrid left-back adm\u2026",
-      "timestamp": "2026-12-17T14:40:59.229580Z",
+      "timestamp": "2026-12-17T19:25:37.505220Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has finally revealed what he said to Lionel Messi during their viral 2026 World Cup final confrontation. Appearing in the new Amazon Prime Video documentary 'A Team Called Spain, World Champions 2026', the Real Madrid full-back a\u2026",
-      "timestamp": "2026-12-17T14:40:59.229785Z",
+      "timestamp": "2026-12-17T19:25:37.505458Z",
       "links": [
         {
           "label": "Source",
@@ -164,72 +192,46 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "New York City Mayor Zohran Mamdani has criticised Netflix's reported deal for the US rights to the FIFA World Cup 2030 and 2034, posting that the people's game shouldn't be behind a paywall. The New York Times reports Netflix will pay more than $3.5 billion f\u2026",
-      "timestamp": "2026-12-17T14:40:59.230374Z",
+      "timestamp": "2026-12-17T19:25:37.506245Z",
       "links": [
         {
           "label": "Source",
           "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
         }
       ]
-    },
-    {
-      "title": "College Football Playoff National Championship Game to return to Miami's Hard Rock Stadium in 2030",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Hard Rock Stadium will get to host the national championship game for a third time in 2030.",
-      "timestamp": "2026-12-17T14:40:59.230545Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-national-championship-game-to-return-to-miamis-hard-rock-stadium-in-2030-233905828.html"
-        }
-      ]
-    },
-    {
-      "title": "Zohran Mamdani not happy with World Cup\u2019s Netflix decision",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "New York City/ New Jersey was one of the host cities for the 2026 World Cup, and NYC Mayor Zohran Mamdani made his love for soccer abundantly clear, helping make tickets affordable for everyday New Yorkers and even announcing 24/7 soccer fields open to the pu\u2026",
-      "timestamp": "2026-12-17T14:40:59.230624Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://thecomeback.com/soccer/zohran-mamdani-reacts-world-cup-netflix.html"
-        }
-      ]
-    },
-    {
-      "title": "Miami to host 2030 College Football Playoff national championship game",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "The College Football Playoff national title game is coming back to South Florida. Hard Rock Stadium will host the 2030 national championship, the CFP announced on Monday. Hard Rock Stadium will become the first three-time host of the CFP National Championship\u2026",
-      "timestamp": "2026-12-17T14:40:59.230652Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.sun-sentinel.com/2026/12/14/cfp-title-2030/"
-        }
-      ]
-    },
-    {
-      "title": "NYC Mayor Mamdani Slams Netflix\u2019s $3.5 Billion World Cup Deal, Game \u2018Shouldn\u2019t Be Behind a Paywall\u2019",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "The future of watching the FIFA World Cup in the United States has become a point of contention, with one of the country\u2019s most prominent soccer fans weighing in on the debate. New York City Mayor Zohran Mamdani criticized the prospect of Americans needing a \u2026",
-      "timestamp": "2026-12-17T14:40:59.230681Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://firstforsports.com/nyc-mayor-mamdani-slams-netflixs-3-5-billion-world-cup-deal-game-shouldnt-be-behind-a-paywall/"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 17",
+      "loc": "Global",
+      "event": "LEGO Editions FIFA World Cup Official Trophy Building Set for $113 + free shipping",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealnews.com/products/LEGO/LEGO-Editions-FIFA-World-Cup-Official-Trophy-Building-Set/573111.html"
+        }
+      ]
+    },
+    {
+      "date": "Dec 17",
+      "loc": "Global",
+      "event": "Cristiano Ronaldo couldn\u2019t escape 2026 World Cup heartbreak as documentary reveals Spain\u2019s Luis de la Fuente used one key weapon against Portugal",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-couldnt-escape-2026-world-cup-heartbreak-as-documentary-reveals-spains-luis-de-la-fuente-used-one-key-weapon-against-portugal/"
+        }
+      ]
+    },
     {
       "date": "Dec 17",
       "loc": "Global",
@@ -274,67 +276,7 @@
           "url": "https://timesofindia.indiatimes.com/technology/tech-news/new-york-mayor-zohran-mamdani-sends-a-peoples-game-message-as-netflix-wins-us-streaming-rights-for-fifa-2030-and-2034-world-cups-says-shouldnt-be-/articleshow/136752625.cms"
         }
       ]
-    },
-    {
-      "date": "Dec 17",
-      "loc": "Miami",
-      "event": "College Football Playoff National Championship Game to return to Miami's Hard Rock Stadium in 2030",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sports.yahoo.com/college-football/breaking-news/article/college-football-playoff-national-championship-game-to-return-to-miamis-hard-rock-stadium-in-2030-233905828.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 17",
-      "loc": "Global",
-      "event": "Zohran Mamdani not happy with World Cup\u2019s Netflix decision",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://thecomeback.com/soccer/zohran-mamdani-reacts-world-cup-netflix.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 17",
-      "loc": "Miami",
-      "event": "Miami to host 2030 College Football Playoff national championship game",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.sun-sentinel.com/2026/12/14/cfp-title-2030/"
-        }
-      ]
-    },
-    {
-      "date": "Dec 17",
-      "loc": "Global",
-      "event": "NYC Mayor Mamdani Slams Netflix\u2019s $3.5 Billion World Cup Deal, Game \u2018Shouldn\u2019t Be Behind a Paywall\u2019",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://firstforsports.com/nyc-mayor-mamdani-slams-netflixs-3-5-billion-world-cup-deal-game-shouldnt-be-behind-a-paywall/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-17T14:40:59.230837Z"
+  "lastUpdated": "2026-12-17T19:25:37.506445Z"
 }
