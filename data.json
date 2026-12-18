@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 4
+    "p3": 5
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "\u2018Absolutely ruined a magical, bucket list event\u2019: President Trump caused a major problem at Army-Navy game",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Over the weekend, the Army Black Knights beat the Navy Midshipmen 27-24 in a thriller at MetLife Stadium with President Donald Trump in attendance for the 127th Army-Navy Game. Unfortunately, plenty of fans who paid to see it in person didn\u2019t get to see much \u2026",
+      "timestamp": "2026-12-18T08:55:41.123923Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://thecomeback.com/college-football/absolutely-ruined-a-magical-bucket-list-event-president-trump-caused-a-major-problem-at-army-navy-game.html"
+        }
+      ]
+    },
+    {
       "title": "LEGO Editions FIFA World Cup Official Trophy Building Set for $113 + free shipping",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
-      "timestamp": "2026-12-18T02:50:58.246057Z",
+      "timestamp": "2026-12-18T08:55:41.124034Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
-      "timestamp": "2026-12-18T02:50:58.246153Z",
+      "timestamp": "2026-12-18T08:55:41.124089Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has revealed the sarcastic reply he gave Lionel Messi after the Argentina captain demanded he be sent off for covering his mouth during the 2026 World Cup final. Speaking in Amazon\u2019s new documentary, the Real Madrid left-back adm\u2026",
-      "timestamp": "2026-12-18T02:50:58.246486Z",
+      "timestamp": "2026-12-18T08:55:41.124438Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has finally revealed what he said to Lionel Messi during their viral 2026 World Cup final confrontation. Appearing in the new Amazon Prime Video documentary 'A Team Called Spain, World Champions 2026', the Real Madrid full-back a\u2026",
-      "timestamp": "2026-12-18T02:50:58.246694Z",
+      "timestamp": "2026-12-18T08:55:41.124656Z",
       "links": [
         {
           "label": "Source",
@@ -188,6 +202,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 18",
+      "loc": "New York / New Jersey",
+      "event": "\u2018Absolutely ruined a magical, bucket list event\u2019: President Trump caused a major problem at Army-Navy game",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://thecomeback.com/college-football/absolutely-ruined-a-magical-bucket-list-event-president-trump-caused-a-major-problem-at-army-navy-game.html"
+        }
+      ]
+    },
     {
       "date": "Dec 18",
       "loc": "Global",
@@ -249,5 +278,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T02:50:58.247399Z"
+  "lastUpdated": "2026-12-18T08:55:41.125301Z"
 }
