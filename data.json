@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 7
+    "p3": 8
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "\u2018It\u2019s About Money\u2019: Vancouver\u2019s Turf Reignites MLS Field Debate",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "BC Place used grass for the World Cup.",
+      "timestamp": "2026-12-18T23:57:36.757434Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://frontofficesports.com/article/vancouver-mls-cup-shag-rug-turf/"
+        }
+      ]
+    },
+    {
       "title": "Dallas Cowboys stadium named host for 2027 Gold Cup final",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The home venue for the NFL's Dallas Cowboys, AT&T Stadium, was named on Thursday as host for next year's Gold Cup final by regional football governing body CONCACAF.\nThe championship match will be played on July 11, 2027, at the stadium in Arlington, Texas, w\u2026",
-      "timestamp": "2026-12-18T20:15:50.282517Z",
+      "timestamp": "2026-12-18T23:57:36.757616Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The Vancouver Whitecaps will host the New England Revolution for the 2026 MLS Cup at BC Place on Friday, December 18, and Apple announced today that the final will stream live on Apple TV in more than 100 countries and regions, including Canada. Kickoff is at\u2026",
-      "timestamp": "2026-12-18T20:15:50.282676Z",
+      "timestamp": "2026-12-18T23:57:36.757739Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Over the weekend, the Army Black Knights beat the Navy Midshipmen 27-24 in a thriller at MetLife Stadium with President Donald Trump in attendance for the 127th Army-Navy Game. Unfortunately, plenty of fans who paid to see it in person didn\u2019t get to see much \u2026",
-      "timestamp": "2026-12-18T20:15:50.283125Z",
+      "timestamp": "2026-12-18T23:57:36.758064Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
-      "timestamp": "2026-12-18T20:15:50.283237Z",
+      "timestamp": "2026-12-18T23:57:36.758146Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
-      "timestamp": "2026-12-18T20:15:50.283301Z",
+      "timestamp": "2026-12-18T23:57:36.758196Z",
       "links": [
         {
           "label": "Source",
@@ -206,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has revealed the sarcastic reply he gave Lionel Messi after the Argentina captain demanded he be sent off for covering his mouth during the 2026 World Cup final. Speaking in Amazon\u2019s new documentary, the Real Madrid left-back adm\u2026",
-      "timestamp": "2026-12-18T20:15:50.283746Z",
+      "timestamp": "2026-12-18T23:57:36.758524Z",
       "links": [
         {
           "label": "Source",
@@ -220,7 +234,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain defender Marc Cucurella has finally revealed what he said to Lionel Messi during their viral 2026 World Cup final confrontation. Appearing in the new Amazon Prime Video documentary 'A Team Called Spain, World Champions 2026', the Real Madrid full-back a\u2026",
-      "timestamp": "2026-12-18T20:15:50.284033Z",
+      "timestamp": "2026-12-18T23:57:36.758767Z",
       "links": [
         {
           "label": "Source",
@@ -230,6 +244,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 18",
+      "loc": "Vancouver",
+      "event": "\u2018It\u2019s About Money\u2019: Vancouver\u2019s Turf Reignites MLS Field Debate",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://frontofficesports.com/article/vancouver-mls-cup-shag-rug-turf/"
+        }
+      ]
+    },
     {
       "date": "Dec 18",
       "loc": "Dallas",
@@ -336,5 +365,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-18T20:15:50.284374Z"
+  "lastUpdated": "2026-12-18T23:57:36.758937Z"
 }
