@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 8
+    "p3": 6
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix is now the first streaming service to secure exclusive U.S. media rights to both the FIFA World Cup and the FIFA Women\u2019s World Cup.",
-      "timestamp": "2026-12-19T19:22:50.581795Z",
+      "timestamp": "2026-12-19T22:36:54.961922Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Plot: When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, r\u2026",
-      "timestamp": "2026-12-19T19:22:50.582291Z",
+      "timestamp": "2026-12-19T22:36:54.962390Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "BC Place used grass for the World Cup.",
-      "timestamp": "2026-12-19T19:22:50.582426Z",
+      "timestamp": "2026-12-19T22:36:54.962523Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The home venue for the NFL's Dallas Cowboys, AT&T Stadium, was named on Thursday as host for next year's Gold Cup final by regional football governing body CONCACAF.\nThe championship match will be played on July 11, 2027, at the stadium in Arlington, Texas, w\u2026",
-      "timestamp": "2026-12-19T19:22:50.582582Z",
+      "timestamp": "2026-12-19T22:36:54.962676Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The Vancouver Whitecaps will host the New England Revolution for the 2026 MLS Cup at BC Place on Friday, December 18, and Apple announced today that the final will stream live on Apple TV in more than 100 countries and regions, including Canada. Kickoff is at\u2026",
-      "timestamp": "2026-12-19T19:22:50.582680Z",
+      "timestamp": "2026-12-19T22:36:54.962783Z",
       "links": [
         {
           "label": "Source",
@@ -206,39 +206,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Over the weekend, the Army Black Knights beat the Navy Midshipmen 27-24 in a thriller at MetLife Stadium with President Donald Trump in attendance for the 127th Army-Navy Game. Unfortunately, plenty of fans who paid to see it in person didn\u2019t get to see much \u2026",
-      "timestamp": "2026-12-19T19:22:50.583016Z",
+      "timestamp": "2026-12-19T22:36:54.963147Z",
       "links": [
         {
           "label": "Source",
           "url": "https://thecomeback.com/college-football/absolutely-ruined-a-magical-bucket-list-event-president-trump-caused-a-major-problem-at-army-navy-game.html"
-        }
-      ]
-    },
-    {
-      "title": "LEGO Editions FIFA World Cup Official Trophy Building Set for $113 + free shipping",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
-      "timestamp": "2026-12-19T19:22:50.583128Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealnews.com/products/LEGO/LEGO-Editions-FIFA-World-Cup-Official-Trophy-Building-Set/573111.html"
-        }
-      ]
-    },
-    {
-      "title": "Cristiano Ronaldo couldn\u2019t escape 2026 World Cup heartbreak as documentary reveals Spain\u2019s Luis de la Fuente used one key weapon against Portugal",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
-      "timestamp": "2026-12-19T19:22:50.583178Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-couldnt-escape-2026-world-cup-heartbreak-as-documentary-reveals-spains-luis-de-la-fuente-used-one-key-weapon-against-portugal/"
         }
       ]
     }
@@ -333,37 +305,7 @@
           "url": "https://thecomeback.com/college-football/absolutely-ruined-a-magical-bucket-list-event-president-trump-caused-a-major-problem-at-army-navy-game.html"
         }
       ]
-    },
-    {
-      "date": "Dec 19",
-      "loc": "Global",
-      "event": "LEGO Editions FIFA World Cup Official Trophy Building Set for $113 + free shipping",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealnews.com/products/LEGO/LEGO-Editions-FIFA-World-Cup-Official-Trophy-Building-Set/573111.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 19",
-      "loc": "Global",
-      "event": "Cristiano Ronaldo couldn\u2019t escape 2026 World Cup heartbreak as documentary reveals Spain\u2019s Luis de la Fuente used one key weapon against Portugal",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-couldnt-escape-2026-world-cup-heartbreak-as-documentary-reveals-spains-luis-de-la-fuente-used-one-key-weapon-against-portugal/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-19T19:22:50.583410Z"
+  "lastUpdated": "2026-12-19T22:36:54.963363Z"
 }
