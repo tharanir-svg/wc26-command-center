@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 7
+    "p3": 8
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Netflix lands major FIFA World Cup deal. When can fans watch?",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Netflix is now the first streaming service to secure exclusive U.S. media rights to both the FIFA World Cup and the FIFA Women\u2019s World Cup.",
+      "timestamp": "2026-12-19T19:22:50.581795Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
+        }
+      ]
+    },
+    {
       "title": "When the World Stands Still 2026 720p WEB H264-SHIIIT",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Plot: When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, r\u2026",
-      "timestamp": "2026-12-19T15:13:44.113457Z",
+      "timestamp": "2026-12-19T19:22:50.582291Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "BC Place used grass for the World Cup.",
-      "timestamp": "2026-12-19T15:13:44.113611Z",
+      "timestamp": "2026-12-19T19:22:50.582426Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The home venue for the NFL's Dallas Cowboys, AT&T Stadium, was named on Thursday as host for next year's Gold Cup final by regional football governing body CONCACAF.\nThe championship match will be played on July 11, 2027, at the stadium in Arlington, Texas, w\u2026",
-      "timestamp": "2026-12-19T15:13:44.113784Z",
+      "timestamp": "2026-12-19T19:22:50.582582Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The Vancouver Whitecaps will host the New England Revolution for the 2026 MLS Cup at BC Place on Friday, December 18, and Apple announced today that the final will stream live on Apple TV in more than 100 countries and regions, including Canada. Kickoff is at\u2026",
-      "timestamp": "2026-12-19T15:13:44.113881Z",
+      "timestamp": "2026-12-19T19:22:50.582680Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Over the weekend, the Army Black Knights beat the Navy Midshipmen 27-24 in a thriller at MetLife Stadium with President Donald Trump in attendance for the 127th Army-Navy Game. Unfortunately, plenty of fans who paid to see it in person didn\u2019t get to see much \u2026",
-      "timestamp": "2026-12-19T15:13:44.114205Z",
+      "timestamp": "2026-12-19T19:22:50.583016Z",
       "links": [
         {
           "label": "Source",
@@ -206,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "This LEGO Editions FIFA World Cup Official Trophy set is down from $200 at Amazon. It also sits $43 below its 90-day average price. The 2,842-piece set builds a trophy replica over 14.5\" high with a hidden minifigure compartment in the globe. Shipping is free\u2026",
-      "timestamp": "2026-12-19T15:13:44.114289Z",
+      "timestamp": "2026-12-19T19:22:50.583128Z",
       "links": [
         {
           "label": "Source",
@@ -220,7 +234,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Even at 41, however, Ronaldo remained a central figure in the plans of opposing teams, something Spain manager Luis de la Fuente made particularly clear behind closed doors before their decisive encounter. \nCristiano Ronaldo\u2018s final World Cup appearance ended\u2026",
-      "timestamp": "2026-12-19T15:13:44.114339Z",
+      "timestamp": "2026-12-19T19:22:50.583178Z",
       "links": [
         {
           "label": "Source",
@@ -230,6 +244,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 19",
+      "loc": "Global",
+      "event": "Netflix lands major FIFA World Cup deal. When can fans watch?",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
+        }
+      ]
+    },
     {
       "date": "Dec 19",
       "loc": "Global",
@@ -336,5 +365,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-19T15:13:44.114663Z"
+  "lastUpdated": "2026-12-19T19:22:50.583410Z"
 }
