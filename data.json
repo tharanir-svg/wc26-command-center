@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 6
+    "p3": 5
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "All the ways to watch Scheldecross Antwerpen live streams \u2013 including for FREE \u2013 as Van Aert and Van der Poel return in the UCI Cyclocross World Cup 2026/27.",
-      "timestamp": "2026-12-20T21:06:01.910367Z",
+      "timestamp": "2026-12-21T00:47:06.453168Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix is now the first streaming service to secure exclusive U.S. media rights to both the FIFA World Cup and the FIFA Women\u2019s World Cup.",
-      "timestamp": "2026-12-20T21:06:01.910673Z",
+      "timestamp": "2026-12-21T00:47:06.453463Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Plot: When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, r\u2026",
-      "timestamp": "2026-12-20T21:06:01.911107Z",
+      "timestamp": "2026-12-21T00:47:06.453906Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "BC Place used grass for the World Cup.",
-      "timestamp": "2026-12-20T21:06:01.911239Z",
+      "timestamp": "2026-12-21T00:47:06.454041Z",
       "links": [
         {
           "label": "Source",
@@ -192,32 +192,18 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The home venue for the NFL's Dallas Cowboys, AT&T Stadium, was named on Thursday as host for next year's Gold Cup final by regional football governing body CONCACAF.\nThe championship match will be played on July 11, 2027, at the stadium in Arlington, Texas, w\u2026",
-      "timestamp": "2026-12-20T21:06:01.911432Z",
+      "timestamp": "2026-12-21T00:47:06.454245Z",
       "links": [
         {
           "label": "Source",
           "url": "https://sports.yahoo.com/soccer/articles/dallas-cowboys-stadium-named-host-175752490.html"
         }
       ]
-    },
-    {
-      "title": "Whitecaps Host the 2026 MLS Cup Friday, Streaming Live on Apple TV",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "The Vancouver Whitecaps will host the New England Revolution for the 2026 MLS Cup at BC Place on Friday, December 18, and Apple announced today that the final will stream live on Apple TV in more than 100 countries and regions, including Canada. Kickoff is at\u2026",
-      "timestamp": "2026-12-20T21:06:01.911558Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.iphoneincanada.ca/2026/12/17/whitecaps-host-the-2026-mls-cup-friday-streaming-live-on-apple-tv/"
-        }
-      ]
     }
   ],
   "timeline": [
     {
-      "date": "Dec 20",
+      "date": "Dec 21",
       "loc": "Global",
       "event": "How to watch Scheldecross Antwerpen: FREE live streams & schedule for UCI Cyclo-cross World Cup 2026/27 event",
       "type": "News",
@@ -232,7 +218,7 @@
       ]
     },
     {
-      "date": "Dec 20",
+      "date": "Dec 21",
       "loc": "Global",
       "event": "Netflix lands major FIFA World Cup deal. When can fans watch?",
       "type": "News",
@@ -247,7 +233,7 @@
       ]
     },
     {
-      "date": "Dec 20",
+      "date": "Dec 21",
       "loc": "Global",
       "event": "When the World Stands Still 2026 720p WEB H264-SHIIIT",
       "type": "News",
@@ -262,7 +248,7 @@
       ]
     },
     {
-      "date": "Dec 20",
+      "date": "Dec 21",
       "loc": "Vancouver",
       "event": "\u2018It\u2019s About Money\u2019: Vancouver\u2019s Turf Reignites MLS Field Debate",
       "type": "News",
@@ -277,7 +263,7 @@
       ]
     },
     {
-      "date": "Dec 20",
+      "date": "Dec 21",
       "loc": "Dallas",
       "event": "Dallas Cowboys stadium named host for 2027 Gold Cup final",
       "type": "News",
@@ -290,22 +276,7 @@
           "url": "https://sports.yahoo.com/soccer/articles/dallas-cowboys-stadium-named-host-175752490.html"
         }
       ]
-    },
-    {
-      "date": "Dec 20",
-      "loc": "Vancouver",
-      "event": "Whitecaps Host the 2026 MLS Cup Friday, Streaming Live on Apple TV",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.iphoneincanada.ca/2026/12/17/whitecaps-host-the-2026-mls-cup-friday-streaming-live-on-apple-tv/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-20T21:06:01.911723Z"
+  "lastUpdated": "2026-12-21T00:47:06.454481Z"
 }
