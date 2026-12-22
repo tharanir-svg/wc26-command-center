@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 3
+    "p3": 4
   },
   "watchlist": [
     {
@@ -131,12 +131,40 @@
   ],
   "risks": [
     {
+      "title": "Populous unveils first new Saudi World Cup stadium",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Populous has\u00a0completed the 47,000-seat Aramco Stadium in Al Khobar, Saudi Arabia,\u00a0ahead of the 2034 FIFA World Cup and the upcoming 2027 AFC Asian Cup.\nThe post Populous unveils first new Saudi World Cup stadium appeared first on Dezeen.",
+      "timestamp": "2026-12-22T12:12:08.772666Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
+        }
+      ]
+    },
+    {
+      "title": "Toronto's year in photos",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "CBC News photographer Evan Mitsui documented memorable matches during the 2026 FIFA World Cup men's soccer tournament, plus other notable news, entertainment and daily life in Toronto and other parts of Ontario during the year.",
+      "timestamp": "2026-12-22T12:12:08.772721Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-2026-photo-scroller-9.7448292"
+        }
+      ]
+    },
+    {
       "title": "How to watch Scheldecross Antwerpen: FREE live streams & schedule for UCI Cyclo-cross World Cup 2026/27 event",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "All the ways to watch Scheldecross Antwerpen live streams \u2013 including for FREE \u2013 as Van Aert and Van der Poel return in the UCI Cyclocross World Cup 2026/27.",
-      "timestamp": "2026-12-22T04:29:02.653208Z",
+      "timestamp": "2026-12-22T12:12:08.773289Z",
       "links": [
         {
           "label": "Source",
@@ -150,30 +178,46 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix is now the first streaming service to secure exclusive U.S. media rights to both the FIFA World Cup and the FIFA Women\u2019s World Cup.",
-      "timestamp": "2026-12-22T04:29:02.653504Z",
+      "timestamp": "2026-12-22T12:12:08.773562Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
         }
       ]
-    },
-    {
-      "title": "When the World Stands Still 2026 720p WEB H264-SHIIIT",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Plot: When the World Stands Still is an epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, r\u2026",
-      "timestamp": "2026-12-22T04:29:02.653977Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://post.rlsbb.cc/when-the-world-stands-still-2026-720p-web-h264-shiiit/"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 22",
+      "loc": "Global",
+      "event": "Populous unveils first new Saudi World Cup stadium",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 22",
+      "loc": "Global",
+      "event": "Toronto's year in photos",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-2026-photo-scroller-9.7448292"
+        }
+      ]
+    },
     {
       "date": "Dec 22",
       "loc": "Global",
@@ -203,22 +247,7 @@
           "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
         }
       ]
-    },
-    {
-      "date": "Dec 22",
-      "loc": "Global",
-      "event": "When the World Stands Still 2026 720p WEB H264-SHIIIT",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://post.rlsbb.cc/when-the-world-stands-still-2026-720p-web-h264-shiiit/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-22T04:29:02.654253Z"
+  "lastUpdated": "2026-12-22T12:12:08.774180Z"
 }
