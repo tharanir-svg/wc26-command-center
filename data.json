@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Real Madrid threaten to withdraw Bernabeu as a venue if not granted World Cup Final rights",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Florentino Perez and Real Madrid have been on a mission to bring the final of the 2030 FIFA World Cup to the Santiago Bernab\u00e9u for a long time now, but the battle has constantly remained gruelling.Wi...",
+      "timestamp": "2026-12-23T18:16:49.197544Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
+        }
+      ]
+    },
+    {
       "title": "Ranking 15 best World Cups of all time",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Every four years, the FIFA World Cup produces moments that transcend international soccer. From unforgettable goals and controversial decisions to extraordinary individual performances and unexpected champions , the tournament has established itself as the sp\u2026",
-      "timestamp": "2026-12-23T11:53:35.418570Z",
+      "timestamp": "2026-12-23T18:16:49.198041Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Over 100 new advertising clients invested in Telemundo in 2026, with more than 50% buying cross-platform.",
-      "timestamp": "2026-12-23T11:53:35.418682Z",
+      "timestamp": "2026-12-23T18:16:49.198138Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Populous has\u00a0completed the 47,000-seat Aramco Stadium in Al Khobar, Saudi Arabia,\u00a0ahead of the 2034 FIFA World Cup and the upcoming 2027 AFC Asian Cup.\nThe post Populous unveils first new Saudi World Cup stadium appeared first on Dezeen.",
-      "timestamp": "2026-12-23T11:53:35.418831Z",
+      "timestamp": "2026-12-23T18:16:49.198315Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "CBC News photographer Evan Mitsui documented memorable matches during the 2026 FIFA World Cup men's soccer tournament, plus other notable news, entertainment and daily life in Toronto and other parts of Ontario during the year.",
-      "timestamp": "2026-12-23T11:53:35.418861Z",
+      "timestamp": "2026-12-23T18:16:49.198350Z",
       "links": [
         {
           "label": "Source",
@@ -192,30 +206,31 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "All the ways to watch Scheldecross Antwerpen live streams \u2013 including for FREE \u2013 as Van Aert and Van der Poel return in the UCI Cyclocross World Cup 2026/27.",
-      "timestamp": "2026-12-23T11:53:35.419408Z",
+      "timestamp": "2026-12-23T18:16:49.199029Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.techradar.com/entertainment/cycling/scheldecross-antwerpen-free-uci-cyclo-cross-world-cup-2026-27"
         }
       ]
-    },
-    {
-      "title": "Netflix lands major FIFA World Cup deal. When can fans watch?",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Netflix is now the first streaming service to secure exclusive U.S. media rights to both the FIFA World Cup and the FIFA Women\u2019s World Cup.",
-      "timestamp": "2026-12-23T11:53:35.419705Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 23",
+      "loc": "Global",
+      "event": "Real Madrid threaten to withdraw Bernabeu as a venue if not granted World Cup Final rights",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
+        }
+      ]
+    },
     {
       "date": "Dec 23",
       "loc": "Global",
@@ -290,22 +305,7 @@
           "url": "https://www.techradar.com/entertainment/cycling/scheldecross-antwerpen-free-uci-cyclo-cross-world-cup-2026-27"
         }
       ]
-    },
-    {
-      "date": "Dec 23",
-      "loc": "Global",
-      "event": "Netflix lands major FIFA World Cup deal. When can fans watch?",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.elpasotimes.com/story/sports/2026/12/18/fifa-world-cup-on-netflix-what-to-know-about-historic-steaming-deal/93296193007/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-23T11:53:35.419923Z"
+  "lastUpdated": "2026-12-23T18:16:49.199230Z"
 }
