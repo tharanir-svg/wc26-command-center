@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 5
+    "p3": 4
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Sport in 2026: Big money, dirty politics and zero shame",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "From the FIFA World Cup and Winter Olympics to athlete bans and football controversies, a critical look at the scandals that defined 2026 Read Full Article at RT.com",
+      "timestamp": "2026-12-25T16:54:16.356593Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://rt-english.com/news/650519-sports-scandals-of-2026-year/"
+        }
+      ]
+    },
+    {
       "title": "Amazon - HONAV FIFA World Cup Kansas City Host City Collector's Set (3-Piece: Lapel Pin, Keychain & Magnet) $4.37",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No special codes or coupons are required. Get this collector's set while supplies last.",
-      "timestamp": "2026-12-25T09:36:25.950356Z",
+      "timestamp": "2026-12-25T16:54:16.357287Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "When Lazio announced the appointment of Gennaro Gattuso as their new head coach in June, there was little in the way of fanfare.\u00a0And his last job as head coach of the national team ended in disaster when the Azzurri failed to qualify for the 2026 World Cup af\u2026",
-      "timestamp": "2026-12-25T09:36:25.950428Z",
+      "timestamp": "2026-12-25T16:54:16.357356Z",
       "links": [
         {
           "label": "Source",
@@ -164,44 +178,31 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Florentino Perez and Real Madrid have been on a mission to bring the final of the 2030 FIFA World Cup to the Santiago Bernab\u00e9u for a long time now, but the battle has constantly remained gruelling.Wi...",
-      "timestamp": "2026-12-25T09:36:25.950860Z",
+      "timestamp": "2026-12-25T16:54:16.357984Z",
       "links": [
         {
           "label": "Source",
           "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
         }
       ]
-    },
-    {
-      "title": "Ranking 15 best World Cups of all time",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Every four years, the FIFA World Cup produces moments that transcend international soccer. From unforgettable goals and controversial decisions to extraordinary individual performances and unexpected champions , the tournament has established itself as the sp\u2026",
-      "timestamp": "2026-12-25T09:36:25.951320Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://clutchpoints.com/soccer/ranking-best-world-cups-all-time"
-        }
-      ]
-    },
-    {
-      "title": "FIFA World Cup 2026 Helps Telemundo Become No.1 Spanish-Language Network",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Over 100 new advertising clients invested in Telemundo in 2026, with more than 50% buying cross-platform.",
-      "timestamp": "2026-12-25T09:36:25.951411Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 25",
+      "loc": "Global",
+      "event": "Sport in 2026: Big money, dirty politics and zero shame",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://rt-english.com/news/650519-sports-scandals-of-2026-year/"
+        }
+      ]
+    },
     {
       "date": "Dec 25",
       "loc": "Kansas City",
@@ -246,37 +247,7 @@
           "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
         }
       ]
-    },
-    {
-      "date": "Dec 25",
-      "loc": "Global",
-      "event": "Ranking 15 best World Cups of all time",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://clutchpoints.com/soccer/ranking-best-world-cups-all-time"
-        }
-      ]
-    },
-    {
-      "date": "Dec 25",
-      "loc": "Global",
-      "event": "FIFA World Cup 2026 Helps Telemundo Become No.1 Spanish-Language Network",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.adweek.com/convergent-tv/fifa-world-cup-2026-helps-telemundo-become-no1-spanish-language-network/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-25T09:36:25.951675Z"
+  "lastUpdated": "2026-12-25T16:54:16.358892Z"
 }
