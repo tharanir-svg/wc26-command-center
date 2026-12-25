@@ -5,9 +5,9 @@
     "hostCities": 16
   },
   "metrics": {
-    "p1": 0,
+    "p1": 1,
     "p2": 0,
-    "p3": 4
+    "p3": 5
   },
   "watchlist": [
     {
@@ -131,12 +131,40 @@
   ],
   "risks": [
     {
+      "title": "2026 AI Fakes, Video Game Developers, New Jersey Data Centers, More: ResearchBuzz AI Update, December 24, 2026",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "AI PROBLEMS AFP: A year of deception: The AI fakes that shaped 2026. \"From war footage that never existed to bogus images from the FIFA World Cup, AI-generated deception infiltrated many of the biggest news stories of 2026, spreading beyond social media into \u2026",
+      "timestamp": "2026-12-25T21:42:26.246175Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://researchbuzz.me/2026/12/24/2026-ai-fakes-video-game-developers-new-jersey-data-centers-more-researchbuzz-ai-update-december-24-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Competition for World Cup teenager heats up as Arsenal push to sign him",
+      "risk": "high",
+      "severityText": "P1 CRITICAL",
+      "status": "VERIFIED",
+      "description": "Gilberto Mora has emerged as one of the most exciting young talents in world football, having made a significant impression with the Mexico national team at the 2026 World Cup. The attacker was the youngest player at the tournament and played an important rol\u2026",
+      "timestamp": "2026-12-25T21:42:26.246215Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431"
+        }
+      ]
+    },
+    {
       "title": "Sport in 2026: Big money, dirty politics and zero shame",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "From the FIFA World Cup and Winter Olympics to athlete bans and football controversies, a critical look at the scandals that defined 2026 Read Full Article at RT.com",
-      "timestamp": "2026-12-25T16:54:16.356593Z",
+      "timestamp": "2026-12-25T21:42:26.246354Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No special codes or coupons are required. Get this collector's set while supplies last.",
-      "timestamp": "2026-12-25T16:54:16.357287Z",
+      "timestamp": "2026-12-25T21:42:26.246716Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "When Lazio announced the appointment of Gennaro Gattuso as their new head coach in June, there was little in the way of fanfare.\u00a0And his last job as head coach of the national team ended in disaster when the Azzurri failed to qualify for the 2026 World Cup af\u2026",
-      "timestamp": "2026-12-25T16:54:16.357356Z",
+      "timestamp": "2026-12-25T21:42:26.246750Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Florentino Perez and Real Madrid have been on a mission to bring the final of the 2030 FIFA World Cup to the Santiago Bernab\u00e9u for a long time now, but the battle has constantly remained gruelling.Wi...",
-      "timestamp": "2026-12-25T16:54:16.357984Z",
+      "timestamp": "2026-12-25T21:42:26.247049Z",
       "links": [
         {
           "label": "Source",
@@ -188,6 +216,36 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 25",
+      "loc": "Global",
+      "event": "2026 AI Fakes, Video Game Developers, New Jersey Data Centers, More: ResearchBuzz AI Update, December 24, 2026",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://researchbuzz.me/2026/12/24/2026-ai-fakes-video-game-developers-new-jersey-data-centers-more-researchbuzz-ai-update-december-24-2026/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 25",
+      "loc": "Global",
+      "event": "Competition for World Cup teenager heats up as Arsenal push to sign him",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "high",
+      "impact": "P1 CRITICAL",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431"
+        }
+      ]
+    },
     {
       "date": "Dec 25",
       "loc": "Global",
@@ -249,5 +307,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-25T16:54:16.358892Z"
+  "lastUpdated": "2026-12-25T21:42:26.247356Z"
 }
