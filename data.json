@@ -5,7 +5,7 @@
     "hostCities": 16
   },
   "metrics": {
-    "p1": 1,
+    "p1": 2,
     "p2": 0,
     "p3": 4
   },
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
+      "risk": "high",
+      "severityText": "P1 CRITICAL",
+      "status": "VERIFIED",
+      "description": "A top FIFA executive\u2019s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
+      "timestamp": "2026-12-26T23:09:45.358459Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
+        }
+      ]
+    },
+    {
       "title": "2026 AI Fakes, Video Game Developers, New Jersey Data Centers, More: ResearchBuzz AI Update, December 24, 2026",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "AI PROBLEMS AFP: A year of deception: The AI fakes that shaped 2026. \"From war footage that never existed to bogus images from the FIFA World Cup, AI-generated deception infiltrated many of the biggest news stories of 2026, spreading beyond social media into \u2026",
-      "timestamp": "2026-12-26T19:09:31.009010Z",
+      "timestamp": "2026-12-26T23:09:45.358795Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P1 CRITICAL",
       "status": "VERIFIED",
       "description": "Gilberto Mora has emerged as one of the most exciting young talents in world football, having made a significant impression with the Mexico national team at the 2026 World Cup. The attacker was the youngest player at the tournament and played an important rol\u2026",
-      "timestamp": "2026-12-26T19:09:31.009060Z",
+      "timestamp": "2026-12-26T23:09:45.358818Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "From the FIFA World Cup and Winter Olympics to athlete bans and football controversies, a critical look at the scandals that defined 2026 Read Full Article at RT.com",
-      "timestamp": "2026-12-26T19:09:31.009219Z",
+      "timestamp": "2026-12-26T23:09:45.358968Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No special codes or coupons are required. Get this collector's set while supplies last.",
-      "timestamp": "2026-12-26T19:09:31.009656Z",
+      "timestamp": "2026-12-26T23:09:45.359369Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "When Lazio announced the appointment of Gennaro Gattuso as their new head coach in June, there was little in the way of fanfare.\u00a0And his last job as head coach of the national team ended in disaster when the Azzurri failed to qualify for the 2026 World Cup af\u2026",
-      "timestamp": "2026-12-26T19:09:31.009697Z",
+      "timestamp": "2026-12-26T23:09:45.359409Z",
       "links": [
         {
           "label": "Source",
@@ -202,6 +216,21 @@
     }
   ],
   "timeline": [
+    {
+      "date": "Dec 26",
+      "loc": "Global",
+      "event": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "high",
+      "impact": "P1 CRITICAL",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
+        }
+      ]
+    },
     {
       "date": "Dec 26",
       "loc": "Global",
@@ -278,5 +307,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-26T19:09:31.010198Z"
+  "lastUpdated": "2026-12-26T23:09:45.359870Z"
 }
