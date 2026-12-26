@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 1,
     "p2": 0,
-    "p3": 5
+    "p3": 4
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "AI PROBLEMS AFP: A year of deception: The AI fakes that shaped 2026. \"From war footage that never existed to bogus images from the FIFA World Cup, AI-generated deception infiltrated many of the biggest news stories of 2026, spreading beyond social media into \u2026",
-      "timestamp": "2026-12-26T14:29:33.476869Z",
+      "timestamp": "2026-12-26T19:09:31.009010Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P1 CRITICAL",
       "status": "VERIFIED",
       "description": "Gilberto Mora has emerged as one of the most exciting young talents in world football, having made a significant impression with the Mexico national team at the 2026 World Cup. The attacker was the youngest player at the tournament and played an important rol\u2026",
-      "timestamp": "2026-12-26T14:29:33.476906Z",
+      "timestamp": "2026-12-26T19:09:31.009060Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "From the FIFA World Cup and Winter Olympics to athlete bans and football controversies, a critical look at the scandals that defined 2026 Read Full Article at RT.com",
-      "timestamp": "2026-12-26T14:29:33.477059Z",
+      "timestamp": "2026-12-26T19:09:31.009219Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "No special codes or coupons are required. Get this collector's set while supplies last.",
-      "timestamp": "2026-12-26T14:29:33.477492Z",
+      "timestamp": "2026-12-26T19:09:31.009656Z",
       "links": [
         {
           "label": "Source",
@@ -192,25 +192,11 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "When Lazio announced the appointment of Gennaro Gattuso as their new head coach in June, there was little in the way of fanfare.\u00a0And his last job as head coach of the national team ended in disaster when the Azzurri failed to qualify for the 2026 World Cup af\u2026",
-      "timestamp": "2026-12-26T14:29:33.477534Z",
+      "timestamp": "2026-12-26T19:09:31.009697Z",
       "links": [
         {
           "label": "Source",
           "url": "https://sports.yahoo.com/soccer/articles/football-life-gattuso-rebuilt-lazio-114205970.html"
-        }
-      ]
-    },
-    {
-      "title": "Real Madrid threaten to withdraw Bernabeu as a venue if not granted World Cup Final rights",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Florentino Perez and Real Madrid have been on a mission to bring the final of the 2030 FIFA World Cup to the Santiago Bernab\u00e9u for a long time now, but the battle has constantly remained gruelling.Wi...",
-      "timestamp": "2026-12-26T14:29:33.477897Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
         }
       ]
     }
@@ -290,22 +276,7 @@
           "url": "https://sports.yahoo.com/soccer/articles/football-life-gattuso-rebuilt-lazio-114205970.html"
         }
       ]
-    },
-    {
-      "date": "Dec 26",
-      "loc": "Global",
-      "event": "Real Madrid threaten to withdraw Bernabeu as a venue if not granted World Cup Final rights",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://madriduniversal.com/real-madrid-threaten-to-withdraw-bernabeu-as-a-venue-if-not-granted-world-cup-final-rights/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-26T14:29:33.478039Z"
+  "lastUpdated": "2026-12-26T19:09:31.010198Z"
 }
