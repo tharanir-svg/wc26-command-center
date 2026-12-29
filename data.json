@@ -5,9 +5,9 @@
     "hostCities": 16
   },
   "metrics": {
-    "p1": 2,
+    "p1": 1,
     "p2": 0,
-    "p3": 3
+    "p3": 2
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "A top FIFA executive's wife who works for Visa Inc. has sued a hotel chain, saying it refused to return USD 100,000 in family heirlooms she left in a Manhattan hotel's room safe after claiming the jewellery was lost during hotel renovations.\nEmily McCall of C\u2026",
-      "timestamp": "2026-12-29T10:07:48.579576Z",
+      "timestamp": "2026-12-29T18:20:57.097787Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Spain won the expanded 2026 World Cup, while Mbapp\u00e9 surpassed Messi's goals record. Arsenal, PSG, Manchester City, Harry Kane and African football also made headlines.",
-      "timestamp": "2026-12-29T10:07:48.579652Z",
+      "timestamp": "2026-12-29T18:20:57.097869Z",
       "links": [
         {
           "label": "Source",
@@ -164,39 +164,11 @@
       "severityText": "P1 CRITICAL",
       "status": "VERIFIED",
       "description": "A top FIFA executive\u2019s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
-      "timestamp": "2026-12-29T10:07:48.579689Z",
+      "timestamp": "2026-12-29T18:20:57.097941Z",
       "links": [
         {
           "label": "Source",
           "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
-        }
-      ]
-    },
-    {
-      "title": "2026 AI Fakes, Video Game Developers, New Jersey Data Centers, More: ResearchBuzz AI Update, December 24, 2026",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "AI PROBLEMS AFP: A year of deception: The AI fakes that shaped 2026. \"From war footage that never existed to bogus images from the FIFA World Cup, AI-generated deception infiltrated many of the biggest news stories of 2026, spreading beyond social media into \u2026",
-      "timestamp": "2026-12-29T10:07:48.580026Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://researchbuzz.me/2026/12/24/2026-ai-fakes-video-game-developers-new-jersey-data-centers-more-researchbuzz-ai-update-december-24-2026/"
-        }
-      ]
-    },
-    {
-      "title": "Competition for World Cup teenager heats up as Arsenal push to sign him",
-      "risk": "high",
-      "severityText": "P1 CRITICAL",
-      "status": "VERIFIED",
-      "description": "Gilberto Mora has emerged as one of the most exciting young talents in world football, having made a significant impression with the Mexico national team at the 2026 World Cup. The attacker was the youngest player at the tournament and played an important rol\u2026",
-      "timestamp": "2026-12-29T10:07:48.580069Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431"
         }
       ]
     }
@@ -246,37 +218,7 @@
           "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
         }
       ]
-    },
-    {
-      "date": "Dec 29",
-      "loc": "Global",
-      "event": "2026 AI Fakes, Video Game Developers, New Jersey Data Centers, More: ResearchBuzz AI Update, December 24, 2026",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://researchbuzz.me/2026/12/24/2026-ai-fakes-video-game-developers-new-jersey-data-centers-more-researchbuzz-ai-update-december-24-2026/"
-        }
-      ]
-    },
-    {
-      "date": "Dec 29",
-      "loc": "Global",
-      "event": "Competition for World Cup teenager heats up as Arsenal push to sign him",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "high",
-      "impact": "P1 CRITICAL",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2026-12-29T10:07:48.580250Z"
+  "lastUpdated": "2026-12-29T18:20:57.098302Z"
 }
