@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 1
+    "p3": 6
   },
   "watchlist": [
     {
@@ -131,25 +131,181 @@
   ],
   "risks": [
     {
-      "title": "No active World Cup security issues detected",
+      "title": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "No verified FIFA World Cup 2026 operational, transportation or security disruptions detected.",
-      "timestamp": "2026-12-30T12:21:59.031008Z",
-      "links": []
+      "description": "Amazon offers the Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $5.73. That's an $11 low.\u00a0 Shipping is free for Prime members. Buy Now at Amazon",
+      "timestamp": "2026-12-30T19:56:59.466423Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
+        }
+      ]
+    },
+    {
+      "title": "Mauricio Pochettino makes Folarin Balogun World Cup admission after red card controversy",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Former U.S. Men's National Team boss Mauricio Pochettino has addressed Folarin Balogun's controversial 2026 FIFA World Cup red card suspension, admitting FIFA's decision to suspend his ban may have backfired for the USMNT",
+      "timestamp": "2026-12-30T19:56:59.466537Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.alloutsoccer.com/news/pochettino-balogun-usmnt-world-cup-2145536"
+        }
+      ]
+    },
+    {
+      "title": "Pochettino on Folarin Balogun\u2019s overturned red card: \u201cWho knows the reality?\u201d",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "It\u2019s been months since Folarin Balogun\u2019s overturned red card at the 2026 FIFA World Cup and former U.S. Men\u2019s National Team head coach Mauricio Pochettino still doesn\u2019t know the full details. Pochettino was asked about the situation on Tuesday during his prem\u2026",
+      "timestamp": "2026-12-30T19:56:59.466573Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sbisoccer.com/2026/12/pochettino-on-folarin-baloguns-overturned-red-card-who-knows-the-reality"
+        }
+      ]
+    },
+    {
+      "title": "Aminul vows sports clean-up, assures India of World Cup security",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "The government will investigate allegations of financial irregularities and administrative Details \nThe post Aminul vows sports clean-up, assures India of World Cup security appeared first on SYLHETMIRROR.COM.",
+      "timestamp": "2026-12-30T19:56:59.466638Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sylhetmirror.com/2026/12/29/aminul-vows-sports-clean-up-assures-india-of-world-cup-security/"
+        }
+      ]
+    },
+    {
+      "title": "FIFA President Gianni Infantino 'overwhelmed' after touring Saudi Arabia's first operational 2034 World Cup stadium",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "FIFA President Gianni Infantino travelled to Al Khobar to inspect the Aramco Stadium, the first newly-built 2034 World Cup ground to become fully operational. His Eastern Province visit also took in Aramco headquarters and a cultural hub in Dhahran, yet the 4\u2026",
+      "timestamp": "2026-12-30T19:56:59.466730Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.goal.com/en-us/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7"
+        }
+      ]
+    },
+    {
+      "title": "Real Madrid face major obstacle in bid to host 2030 FIFA World Cup final at Santiago Bernabeu",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "One of Real Madrid president Florentino Perez\u2019s biggest dreams following the renovation of the Santiago Bernabeu was to bring the 2030 World Cup final to the Spanish capital.The marquee tournament i...",
+      "timestamp": "2026-12-30T19:56:59.466777Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://madriduniversal.com/real-madrid-face-major-obstacle-in-bid-to-host-2030-fifa-world-cup-final-at-santiago-bernabeu/"
+        }
+      ]
     }
   ],
   "timeline": [
     {
       "date": "Dec 30",
       "loc": "Global",
-      "event": "Monitoring cycle completed",
-      "type": "System",
+      "event": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
+      "type": "News",
       "confidence": "Confirmed",
       "risk": "low",
-      "impact": "P3 ADVISORY"
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
+        }
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "loc": "Global",
+      "event": "Mauricio Pochettino makes Folarin Balogun World Cup admission after red card controversy",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.alloutsoccer.com/news/pochettino-balogun-usmnt-world-cup-2145536"
+        }
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "loc": "Global",
+      "event": "Pochettino on Folarin Balogun\u2019s overturned red card: \u201cWho knows the reality?\u201d",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sbisoccer.com/2026/12/pochettino-on-folarin-baloguns-overturned-red-card-who-knows-the-reality"
+        }
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "loc": "Global",
+      "event": "Aminul vows sports clean-up, assures India of World Cup security",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sylhetmirror.com/2026/12/29/aminul-vows-sports-clean-up-assures-india-of-world-cup-security/"
+        }
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "loc": "Global",
+      "event": "FIFA President Gianni Infantino 'overwhelmed' after touring Saudi Arabia's first operational 2034 World Cup stadium",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.goal.com/en-us/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7"
+        }
+      ]
+    },
+    {
+      "date": "Dec 30",
+      "loc": "Global",
+      "event": "Real Madrid face major obstacle in bid to host 2030 FIFA World Cup final at Santiago Bernabeu",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://madriduniversal.com/real-madrid-face-major-obstacle-in-bid-to-host-2030-fifa-world-cup-final-at-santiago-bernabeu/"
+        }
+      ]
     }
   ],
-  "lastUpdated": "2026-12-30T12:21:59.031160Z"
+  "lastUpdated": "2026-12-30T19:56:59.467861Z"
 }
