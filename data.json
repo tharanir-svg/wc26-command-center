@@ -5,9 +5,9 @@
     "hostCities": 16
   },
   "metrics": {
-    "p1": 1,
+    "p1": 0,
     "p2": 0,
-    "p3": 2
+    "p3": 1
   },
   "watchlist": [
     {
@@ -131,94 +131,25 @@
   ],
   "risks": [
     {
-      "title": "Visa exec sues hotel over losing $100K in jewellery during Fifa World Cup",
+      "title": "No active World Cup security issues detected",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
-      "description": "A top FIFA executive's wife who works for Visa Inc. has sued a hotel chain, saying it refused to return USD 100,000 in family heirlooms she left in a Manhattan hotel's room safe after claiming the jewellery was lost during hotel renovations.\nEmily McCall of C\u2026",
-      "timestamp": "2026-12-30T04:36:55.746315Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.business-standard.com/world-news/visa-exec-sues-hotel-over-losing-100k-in-jewellery-during-fifa-world-cup-126122600026_1.html"
-        }
-      ]
-    },
-    {
-      "title": "Top 10 Soccer Stories of 2026: Spain Wins World Cup, Arsenal End 22-Year Wait and Mbappe Breaks Messi's Record",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Spain won the expanded 2026 World Cup, while Mbapp\u00e9 surpassed Messi's goals record. Arsenal, PSG, Manchester City, Harry Kane and African football also made headlines.",
-      "timestamp": "2026-12-30T04:36:55.746411Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.ibtimes.com.au/2026-biggest-football-stories-spain-mbappe-messi-1881902"
-        }
-      ]
-    },
-    {
-      "title": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
-      "risk": "high",
-      "severityText": "P1 CRITICAL",
-      "status": "VERIFIED",
-      "description": "A top FIFA executive\u2019s wife who works for Visa Inc. has sued the Marriott hotel chain, saying it refused to return $100,000 in family heirlooms after claiming they were lost during renovations",
-      "timestamp": "2026-12-30T04:36:55.746459Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
-        }
-      ]
+      "description": "No verified FIFA World Cup 2026 operational, transportation or security disruptions detected.",
+      "timestamp": "2026-12-30T12:21:59.031008Z",
+      "links": []
     }
   ],
   "timeline": [
     {
       "date": "Dec 30",
       "loc": "Global",
-      "event": "Visa exec sues hotel over losing $100K in jewellery during Fifa World Cup",
-      "type": "News",
+      "event": "Monitoring cycle completed",
+      "type": "System",
       "confidence": "Confirmed",
       "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.business-standard.com/world-news/visa-exec-sues-hotel-over-losing-100k-in-jewellery-during-fifa-world-cup-126122600026_1.html"
-        }
-      ]
-    },
-    {
-      "date": "Dec 30",
-      "loc": "Global",
-      "event": "Top 10 Soccer Stories of 2026: Spain Wins World Cup, Arsenal End 22-Year Wait and Mbappe Breaks Messi's Record",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.ibtimes.com.au/2026-biggest-football-stories-spain-mbappe-messi-1881902"
-        }
-      ]
-    },
-    {
-      "date": "Dec 30",
-      "loc": "Global",
-      "event": "Executive working at FIFA World Cup says hotel won't pay for losing $100K in jewelry",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "high",
-      "impact": "P1 CRITICAL",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://abcnews.com/US/wireStory/visa-executive-working-fifa-world-cup-hotel-pay-139181781"
-        }
-      ]
+      "impact": "P3 ADVISORY"
     }
   ],
-  "lastUpdated": "2026-12-30T04:36:55.746665Z"
+  "lastUpdated": "2026-12-30T12:21:59.031160Z"
 }
