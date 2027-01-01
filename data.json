@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 6
+    "p3": 7
   },
   "watchlist": [
     {
@@ -131,12 +131,26 @@
   ],
   "risks": [
     {
+      "title": "Year In Review: World Cup, USMNT, Balogun, Dominate U.S. Headlines",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "The FIFA World Cup, U.S. Men's National Team, the Folarin Balogun controversy dominated the U.S. soccer headlines in 2026",
+      "timestamp": "2027-01-01T02:15:29.221162Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/"
+        }
+      ]
+    },
+    {
       "title": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Amazon offers the Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $5.73. That's an $11 low.\u00a0 Shipping is free for Prime members. Buy Now at Amazon",
-      "timestamp": "2026-12-31T21:36:22.017843Z",
+      "timestamp": "2027-01-01T02:15:29.221770Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Former U.S. Men's National Team boss Mauricio Pochettino has addressed Folarin Balogun's controversial 2026 FIFA World Cup red card suspension, admitting FIFA's decision to suspend his ban may have backfired for the USMNT",
-      "timestamp": "2026-12-31T21:36:22.017965Z",
+      "timestamp": "2027-01-01T02:15:29.221854Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +178,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "It\u2019s been months since Folarin Balogun\u2019s overturned red card at the 2026 FIFA World Cup and former U.S. Men\u2019s National Team head coach Mauricio Pochettino still doesn\u2019t know the full details. Pochettino was asked about the situation on Tuesday during his prem\u2026",
-      "timestamp": "2026-12-31T21:36:22.018032Z",
+      "timestamp": "2027-01-01T02:15:29.221885Z",
       "links": [
         {
           "label": "Source",
@@ -178,7 +192,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The government will investigate allegations of financial irregularities and administrative Details \nThe post Aminul vows sports clean-up, assures India of World Cup security appeared first on SYLHETMIRROR.COM.",
-      "timestamp": "2026-12-31T21:36:22.018103Z",
+      "timestamp": "2027-01-01T02:15:29.221945Z",
       "links": [
         {
           "label": "Source",
@@ -192,7 +206,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "FIFA President Gianni Infantino travelled to Al Khobar to inspect the Aramco Stadium, the first newly-built 2034 World Cup ground to become fully operational. His Eastern Province visit also took in Aramco headquarters and a cultural hub in Dhahran, yet the 4\u2026",
-      "timestamp": "2026-12-31T21:36:22.018189Z",
+      "timestamp": "2027-01-01T02:15:29.222020Z",
       "links": [
         {
           "label": "Source",
@@ -206,7 +220,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "One of Real Madrid president Florentino Perez\u2019s biggest dreams following the renovation of the Santiago Bernabeu was to bring the 2030 World Cup final to the Spanish capital.The marquee tournament i...",
-      "timestamp": "2026-12-31T21:36:22.018240Z",
+      "timestamp": "2027-01-01T02:15:29.222066Z",
       "links": [
         {
           "label": "Source",
@@ -217,7 +231,22 @@
   ],
   "timeline": [
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
+      "loc": "Global",
+      "event": "Year In Review: World Cup, USMNT, Balogun, Dominate U.S. Headlines",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/"
+        }
+      ]
+    },
+    {
+      "date": "Jan 01",
       "loc": "Global",
       "event": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
       "type": "News",
@@ -232,7 +261,7 @@
       ]
     },
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
       "loc": "Global",
       "event": "Mauricio Pochettino makes Folarin Balogun World Cup admission after red card controversy",
       "type": "News",
@@ -247,7 +276,7 @@
       ]
     },
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
       "loc": "Global",
       "event": "Pochettino on Folarin Balogun\u2019s overturned red card: \u201cWho knows the reality?\u201d",
       "type": "News",
@@ -262,7 +291,7 @@
       ]
     },
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
       "loc": "Global",
       "event": "Aminul vows sports clean-up, assures India of World Cup security",
       "type": "News",
@@ -277,7 +306,7 @@
       ]
     },
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
       "loc": "Global",
       "event": "FIFA President Gianni Infantino 'overwhelmed' after touring Saudi Arabia's first operational 2034 World Cup stadium",
       "type": "News",
@@ -292,7 +321,7 @@
       ]
     },
     {
-      "date": "Dec 31",
+      "date": "Jan 01",
       "loc": "Global",
       "event": "Real Madrid face major obstacle in bid to host 2030 FIFA World Cup final at Santiago Bernabeu",
       "type": "News",
@@ -307,5 +336,5 @@
       ]
     }
   ],
-  "lastUpdated": "2026-12-31T21:36:22.018872Z"
+  "lastUpdated": "2027-01-01T02:15:29.222520Z"
 }
