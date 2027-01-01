@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 7
+    "p3": 5
   },
   "watchlist": [
     {
@@ -131,12 +131,54 @@
   ],
   "risks": [
     {
+      "title": "Netflix Removes \u2018FIFA World Cup: Launch Edition\u2019 Game Without Warning",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Netflix has unexpectedly pulled its flagship FIFA title from its TV and web library, scrubbing all mentions of the game on New Year's Eve.",
+      "timestamp": "2027-01-01T18:36:23.388400Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.whats-on-netflix.com/news/netflix-games/netflix-removes-fifa-world-cup-launch-edition/"
+        }
+      ]
+    },
+    {
+      "title": "From Super Bowl glory to World Cup excitement: Seattle\u2019s biggest sports moments of 2026",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Relive Seattle's biggest sports moments of 2026, from the Seahawks' Super Bowl victory and FIFA World Cup to Rick Rizzs' retirement and hopes for the SuperSonics.",
+      "timestamp": "2027-01-01T18:36:23.388455Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sports.yahoo.com/general/articles/super-bowl-glory-world-cup-115208832.html"
+        }
+      ]
+    },
+    {
+      "title": "Why The Falcons Grew 59% In Value In 2026 \u2014 More Than Any Other Major U.S. Sports Team",
+      "risk": "low",
+      "severityText": "P3 ADVISORY",
+      "status": "VERIFIED",
+      "description": "Despite disappointing results on the field, the Falcons are now worth $10.1 billion as Mercedes-Benz Stadium cements itself as a year-round entertainment powerhouse.",
+      "timestamp": "2027-01-01T18:36:23.388513Z",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.forbes.com/sites/hanktucker/2026/12/23/why-the-falcons-grew-59-in-value-in-2026-more-than-any-other-major-us-sports-team/"
+        }
+      ]
+    },
+    {
       "title": "Year In Review: World Cup, USMNT, Balogun, Dominate U.S. Headlines",
       "risk": "low",
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The FIFA World Cup, U.S. Men's National Team, the Folarin Balogun controversy dominated the U.S. soccer headlines in 2026",
-      "timestamp": "2027-01-01T10:21:51.463773Z",
+      "timestamp": "2027-01-01T18:36:23.388709Z",
       "links": [
         {
           "label": "Source",
@@ -150,86 +192,61 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Amazon offers the Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $5.73. That's an $11 low.\u00a0 Shipping is free for Prime members. Buy Now at Amazon",
-      "timestamp": "2027-01-01T10:21:51.464383Z",
+      "timestamp": "2027-01-01T18:36:23.389295Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
         }
       ]
-    },
-    {
-      "title": "Mauricio Pochettino makes Folarin Balogun World Cup admission after red card controversy",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Former U.S. Men's National Team boss Mauricio Pochettino has addressed Folarin Balogun's controversial 2026 FIFA World Cup red card suspension, admitting FIFA's decision to suspend his ban may have backfired for the USMNT",
-      "timestamp": "2027-01-01T10:21:51.464470Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.alloutsoccer.com/news/pochettino-balogun-usmnt-world-cup-2145536"
-        }
-      ]
-    },
-    {
-      "title": "Pochettino on Folarin Balogun\u2019s overturned red card: \u201cWho knows the reality?\u201d",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "It\u2019s been months since Folarin Balogun\u2019s overturned red card at the 2026 FIFA World Cup and former U.S. Men\u2019s National Team head coach Mauricio Pochettino still doesn\u2019t know the full details. Pochettino was asked about the situation on Tuesday during his prem\u2026",
-      "timestamp": "2027-01-01T10:21:51.464503Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sbisoccer.com/2026/12/pochettino-on-folarin-baloguns-overturned-red-card-who-knows-the-reality"
-        }
-      ]
-    },
-    {
-      "title": "Aminul vows sports clean-up, assures India of World Cup security",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "The government will investigate allegations of financial irregularities and administrative Details \nThe post Aminul vows sports clean-up, assures India of World Cup security appeared first on SYLHETMIRROR.COM.",
-      "timestamp": "2027-01-01T10:21:51.464567Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sylhetmirror.com/2026/12/29/aminul-vows-sports-clean-up-assures-india-of-world-cup-security/"
-        }
-      ]
-    },
-    {
-      "title": "FIFA President Gianni Infantino 'overwhelmed' after touring Saudi Arabia's first operational 2034 World Cup stadium",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "FIFA President Gianni Infantino travelled to Al Khobar to inspect the Aramco Stadium, the first newly-built 2034 World Cup ground to become fully operational. His Eastern Province visit also took in Aramco headquarters and a cultural hub in Dhahran, yet the 4\u2026",
-      "timestamp": "2027-01-01T10:21:51.464643Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.goal.com/en-us/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7"
-        }
-      ]
-    },
-    {
-      "title": "Real Madrid face major obstacle in bid to host 2030 FIFA World Cup final at Santiago Bernabeu",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "One of Real Madrid president Florentino Perez\u2019s biggest dreams following the renovation of the Santiago Bernabeu was to bring the 2030 World Cup final to the Spanish capital.The marquee tournament i...",
-      "timestamp": "2027-01-01T10:21:51.464690Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://madriduniversal.com/real-madrid-face-major-obstacle-in-bid-to-host-2030-fifa-world-cup-final-at-santiago-bernabeu/"
-        }
-      ]
     }
   ],
   "timeline": [
+    {
+      "date": "Jan 01",
+      "loc": "Global",
+      "event": "Netflix Removes \u2018FIFA World Cup: Launch Edition\u2019 Game Without Warning",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.whats-on-netflix.com/news/netflix-games/netflix-removes-fifa-world-cup-launch-edition/"
+        }
+      ]
+    },
+    {
+      "date": "Jan 01",
+      "loc": "Global",
+      "event": "From Super Bowl glory to World Cup excitement: Seattle\u2019s biggest sports moments of 2026",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://sports.yahoo.com/general/articles/super-bowl-glory-world-cup-115208832.html"
+        }
+      ]
+    },
+    {
+      "date": "Jan 01",
+      "loc": "Atlanta",
+      "event": "Why The Falcons Grew 59% In Value In 2026 \u2014 More Than Any Other Major U.S. Sports Team",
+      "type": "News",
+      "confidence": "Confirmed",
+      "risk": "low",
+      "impact": "P3 ADVISORY",
+      "links": [
+        {
+          "label": "Source",
+          "url": "https://www.forbes.com/sites/hanktucker/2026/12/23/why-the-falcons-grew-59-in-value-in-2026-more-than-any-other-major-us-sports-team/"
+        }
+      ]
+    },
     {
       "date": "Jan 01",
       "loc": "Global",
@@ -259,82 +276,7 @@
           "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
         }
       ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "Mauricio Pochettino makes Folarin Balogun World Cup admission after red card controversy",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.alloutsoccer.com/news/pochettino-balogun-usmnt-world-cup-2145536"
-        }
-      ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "Pochettino on Folarin Balogun\u2019s overturned red card: \u201cWho knows the reality?\u201d",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sbisoccer.com/2026/12/pochettino-on-folarin-baloguns-overturned-red-card-who-knows-the-reality"
-        }
-      ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "Aminul vows sports clean-up, assures India of World Cup security",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://sylhetmirror.com/2026/12/29/aminul-vows-sports-clean-up-assures-india-of-world-cup-security/"
-        }
-      ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "FIFA President Gianni Infantino 'overwhelmed' after touring Saudi Arabia's first operational 2034 World Cup stadium",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.goal.com/en-us/news/fifa-gianni-infantino-saudi-arabia-2034-world-cup-stadium/blt245d1c0c9df108a7"
-        }
-      ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "Real Madrid face major obstacle in bid to host 2030 FIFA World Cup final at Santiago Bernabeu",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://madriduniversal.com/real-madrid-face-major-obstacle-in-bid-to-host-2030-fifa-world-cup-final-at-santiago-bernabeu/"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T10:21:51.465127Z"
+  "lastUpdated": "2027-01-01T18:36:23.389523Z"
 }
