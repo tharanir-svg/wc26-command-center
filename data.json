@@ -7,7 +7,7 @@
   "metrics": {
     "p1": 0,
     "p2": 0,
-    "p3": 5
+    "p3": 4
   },
   "watchlist": [
     {
@@ -136,7 +136,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Netflix has unexpectedly pulled its flagship FIFA title from its TV and web library, scrubbing all mentions of the game on New Year's Eve.",
-      "timestamp": "2027-01-01T18:36:23.388400Z",
+      "timestamp": "2027-01-02T00:18:46.018753Z",
       "links": [
         {
           "label": "Source",
@@ -150,7 +150,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Relive Seattle's biggest sports moments of 2026, from the Seahawks' Super Bowl victory and FIFA World Cup to Rick Rizzs' retirement and hopes for the SuperSonics.",
-      "timestamp": "2027-01-01T18:36:23.388455Z",
+      "timestamp": "2027-01-02T00:18:46.018802Z",
       "links": [
         {
           "label": "Source",
@@ -164,7 +164,7 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "Despite disappointing results on the field, the Falcons are now worth $10.1 billion as Mercedes-Benz Stadium cements itself as a year-round entertainment powerhouse.",
-      "timestamp": "2027-01-01T18:36:23.388513Z",
+      "timestamp": "2027-01-02T00:18:46.018860Z",
       "links": [
         {
           "label": "Source",
@@ -178,32 +178,18 @@
       "severityText": "P3 ADVISORY",
       "status": "VERIFIED",
       "description": "The FIFA World Cup, U.S. Men's National Team, the Folarin Balogun controversy dominated the U.S. soccer headlines in 2026",
-      "timestamp": "2027-01-01T18:36:23.388709Z",
+      "timestamp": "2027-01-02T00:18:46.019055Z",
       "links": [
         {
           "label": "Source",
           "url": "https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/"
         }
       ]
-    },
-    {
-      "title": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
-      "risk": "low",
-      "severityText": "P3 ADVISORY",
-      "status": "VERIFIED",
-      "description": "Amazon offers the Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $5.73. That's an $11 low.\u00a0 Shipping is free for Prime members. Buy Now at Amazon",
-      "timestamp": "2027-01-01T18:36:23.389295Z",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
-        }
-      ]
     }
   ],
   "timeline": [
     {
-      "date": "Jan 01",
+      "date": "Jan 02",
       "loc": "Global",
       "event": "Netflix Removes \u2018FIFA World Cup: Launch Edition\u2019 Game Without Warning",
       "type": "News",
@@ -218,7 +204,7 @@
       ]
     },
     {
-      "date": "Jan 01",
+      "date": "Jan 02",
       "loc": "Global",
       "event": "From Super Bowl glory to World Cup excitement: Seattle\u2019s biggest sports moments of 2026",
       "type": "News",
@@ -233,7 +219,7 @@
       ]
     },
     {
-      "date": "Jan 01",
+      "date": "Jan 02",
       "loc": "Atlanta",
       "event": "Why The Falcons Grew 59% In Value In 2026 \u2014 More Than Any Other Major U.S. Sports Team",
       "type": "News",
@@ -248,7 +234,7 @@
       ]
     },
     {
-      "date": "Jan 01",
+      "date": "Jan 02",
       "loc": "Global",
       "event": "Year In Review: World Cup, USMNT, Balogun, Dominate U.S. Headlines",
       "type": "News",
@@ -261,22 +247,7 @@
           "url": "https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/"
         }
       ]
-    },
-    {
-      "date": "Jan 01",
-      "loc": "Global",
-      "event": "Outerstuff FIFA World Cup 2026 Event Pro Crown Snapback Hat for $6 + free shipping w/ Prime",
-      "type": "News",
-      "confidence": "Confirmed",
-      "risk": "low",
-      "impact": "P3 ADVISORY",
-      "links": [
-        {
-          "label": "Source",
-          "url": "https://www.dealnews.com/Outerstuff-FIFA-World-Cup-2026-Event-Pro-Crown-Snapback-Hat-for-6-free-shipping-w-Prime/22548945.html"
-        }
-      ]
     }
   ],
-  "lastUpdated": "2027-01-01T18:36:23.389523Z"
+  "lastUpdated": "2027-01-02T00:18:46.019641Z"
 }
